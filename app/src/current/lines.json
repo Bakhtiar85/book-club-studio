@@ -1,29 +1,29 @@
 {
  "book": "The Alchemist",
  "author": "Paulo Coelho",
- "part": "Part 1: The Dream",
- "question": "Dream or scam?",
+ "part": "Part 2: Tangier",
+ "question": "Is trusting strangers brave or foolish?",
  "vote": {
-  "noor": "a real dream",
-  "baba": "total scam"
+  "noor": "worth the risk",
+  "baba": "too risky"
  },
- "next": "Next: Part 2 · Tangier",
+ "next": "Next: Part 3 · The Crystal Merchant",
  "book_open": {
   "line": 1,
   "word": "Look"
  },
- "id": "001-alchemist-p1-the-dream",
- "duration": 49.486,
+ "id": "002-alchemist-p2-tangier",
+ "duration": 52.088,
  "lines": [
   {
    "i": 0,
    "who": "baba",
-   "text": "Would you sell your whole flock for a dream, before you even knew it was real?",
+   "text": "Would you trust a stranger in Tangier, and risk losing everything you own?",
    "start": 0.25,
-   "end": 4.312,
+   "end": 4.546,
    "fx": [
     {
-     "on": "dream",
+     "on": "Tangier",
      "punch": true,
      "shake": true,
      "react": "?!"
@@ -33,112 +33,103 @@
   {
    "i": 1,
    "who": "noor",
-   "text": "Not just any dream, Baba. Look!",
-   "start": 4.562,
-   "end": 6.369
+   "text": "Not just any stranger, Baba. Look!",
+   "start": 4.796,
+   "end": 6.858
   },
   {
    "i": 2,
    "who": "narrator",
-   "scene": "hills",
-   "text": "Santiago is a young shepherd, wandering the hills of Spain with his sheep.",
-   "start": 7.069,
-   "end": 11.593,
-   "ambience": "day",
-   "sfx": [
-    {
-     "on": "sheep",
-     "sound": "baa"
-    }
-   ]
+   "scene": "market",
+   "text": "Santiago finally reaches Tangier, and everything about this new country overwhelms him.",
+   "start": 7.558,
+   "end": 13.136,
+   "ambience": "town"
   },
   {
    "i": 3,
    "who": "narrator",
-   "scene": "church",
-   "text": "One night, he beds down in an old ruined church, where a tree grows straight through the roof.",
-   "start": 11.913,
-   "end": 17.186,
-   "ambience": "night"
+   "scene": "guide",
+   "text": "A friendly young stranger offers to guide him to the pyramids, so Santiago trusts him with all his money.",
+   "start": 13.456,
+   "end": 19.887,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "money",
+     "sound": "coins"
+    }
+   ]
   },
   {
    "i": 4,
    "who": "narrator",
-   "scene": "dream",
-   "text": "And the dream returns: a child leads him to the pyramids of Egypt, promising a hidden treasure waits there.",
-   "start": 17.506,
-   "end": 23.972,
-   "ambience": "night",
+   "scene": "robbed",
+   "text": "But in one distracted moment, his new friend disappears completely, and so does the money.",
+   "start": 20.207,
+   "end": 25.714,
+   "ambience": "town",
    "sfx": [
     {
-     "on": "dream",
-     "sound": "shimmer"
-    },
-    {
-     "on": "treasure",
-     "sound": "chime"
+     "on": "disappears",
+     "sound": "gasp"
     }
    ]
   },
   {
    "i": 5,
    "who": "narrator",
-   "scene": "king",
-   "text": "Then a mysterious old king tells him that everyone carries a Personal Legend, a dream worth following.",
-   "start": 24.292,
-   "end": 30.434,
-   "ambience": "town",
+   "scene": "alone",
+   "text": "Alone in the empty market as night falls, Santiago weeps, until he feels the old king's two stones still in his pocket.",
+   "start": 26.034,
+   "end": 33.26,
+   "ambience": "night",
    "sfx": [
     {
-     "on": "Personal",
+     "on": "stones",
      "sound": "chime"
-    },
-    {
-     "on": "Legend",
-     "sound": "shimmer"
     }
    ]
   },
   {
    "i": 6,
    "who": "narrator",
-   "scene": "sail",
-   "text": "So Santiago sells his sheep, and sails for Africa.",
-   "start": 30.754,
-   "end": 34.683,
-   "ambience": "sea",
+   "scene": "resolve",
+   "text": "By morning he decides: he will be an adventurer in search of treasure, not the victim of one bad day.",
+   "start": 33.58,
+   "end": 39.806,
+   "ambience": "day",
    "sfx": [
     {
-     "on": "sheep",
-     "sound": "baa"
+     "on": "adventurer",
+     "sound": "shimmer"
     }
    ]
   },
   {
    "i": 7,
    "who": "baba",
-   "text": "He meets one stranger, and sells his whole flock because of it? That's a scam, beta.",
-   "start": 35.483,
-   "end": 40.544,
+   "text": "Told you, beta. His new friend vanished with all his money!",
+   "start": 40.306,
+   "end": 43.698,
    "fx": [
     {
-     "on": "scam",
+     "on": "vanished",
      "punch": true,
      "shake": true,
-     "react": "!",
-     "react_dur": 1.2
+     "react": "!"
     }
    ]
   },
   {
    "i": 8,
    "who": "noor",
-   "text": "Or it's the start of the greatest adventure of his life!",
-   "start": 40.864,
-   "end": 43.735,
+   "text": "But he chose to be brave, not bitter!",
+   "start": 44.018,
+   "end": 45.835,
    "fx": [
     {
-     "on": "adventure",
+     "on": "brave",
      "punch": true,
      "react": "stars",
      "happy": 1.2,
@@ -149,9 +140,9 @@
   {
    "i": 9,
    "who": "baba",
-   "text": "Next stop, Tangier. I already have a bad feeling about this.",
-   "start": 44.055,
-   "end": 47.427,
+   "text": "Next, a crystal shop. I have a bad feeling about this... again.",
+   "start": 46.155,
+   "end": 50.029,
    "fx": [
     {
      "on": "bad",
@@ -166,8 +157,8 @@
    "i": 10,
    "who": "noor",
    "text": "You always do, Baba!",
-   "start": 47.747,
-   "end": 48.866,
+   "start": 50.349,
+   "end": 51.468,
    "fx": [
     {
      "on": "always",

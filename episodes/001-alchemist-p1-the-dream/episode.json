@@ -1,7 +1,9 @@
 {
  "id": "001-alchemist-p1-the-dream",
  "book": "the-alchemist",
- "status": "rendered",
+ "status": "published",
  "created": "2026-11-21",
- "rendered_at": "2026-11-22"
+ "rendered_at": "2026-11-22",
+ "published_on": "2026-11-22",
+ "url": "https://youtube.com/shorts/LWXrQSQVk_U?feature=share"
 }

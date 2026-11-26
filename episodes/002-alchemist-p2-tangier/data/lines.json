@@ -1,0 +1,172 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 2: Tangier",
+ "question": "Is trusting strangers brave or foolish?",
+ "vote": {
+  "noor": "worth the risk",
+  "baba": "too risky"
+ },
+ "next": "Next: Part 3 · The Crystal Merchant",
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "id": "002-alchemist-p2-tangier",
+ "duration": 52.088,
+ "lines": [
+  {
+   "i": 0,
+   "who": "baba",
+   "text": "Would you trust a stranger in Tangier, and risk losing everything you own?",
+   "start": 0.25,
+   "end": 4.546,
+   "fx": [
+    {
+     "on": "Tangier",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "noor",
+   "text": "Not just any stranger, Baba. Look!",
+   "start": 4.796,
+   "end": 6.858
+  },
+  {
+   "i": 2,
+   "who": "narrator",
+   "scene": "market",
+   "text": "Santiago finally reaches Tangier, and everything about this new country overwhelms him.",
+   "start": 7.558,
+   "end": 13.136,
+   "ambience": "town"
+  },
+  {
+   "i": 3,
+   "who": "narrator",
+   "scene": "guide",
+   "text": "A friendly young stranger offers to guide him to the pyramids, so Santiago trusts him with all his money.",
+   "start": 13.456,
+   "end": 19.887,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "money",
+     "sound": "coins"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "narrator",
+   "scene": "robbed",
+   "text": "But in one distracted moment, his new friend disappears completely, and so does the money.",
+   "start": 20.207,
+   "end": 25.714,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "disappears",
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "narrator",
+   "scene": "alone",
+   "text": "Alone in the empty market as night falls, Santiago weeps, until he feels the old king's two stones still in his pocket.",
+   "start": 26.034,
+   "end": 33.26,
+   "ambience": "night",
+   "sfx": [
+    {
+     "on": "stones",
+     "sound": "chime"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "narrator",
+   "scene": "resolve",
+   "text": "By morning he decides: he will be an adventurer in search of treasure, not the victim of one bad day.",
+   "start": 33.58,
+   "end": 39.806,
+   "ambience": "day",
+   "sfx": [
+    {
+     "on": "adventurer",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "baba",
+   "text": "Told you, beta. His new friend vanished with all his money!",
+   "start": 40.306,
+   "end": 43.698,
+   "fx": [
+    {
+     "on": "vanished",
+     "punch": true,
+     "shake": true,
+     "react": "!"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "noor",
+   "text": "But he chose to be brave, not bitter!",
+   "start": 44.018,
+   "end": 45.835,
+   "fx": [
+    {
+     "on": "brave",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.2,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "baba",
+   "text": "Next, a crystal shop. I have a bad feeling about this... again.",
+   "start": 46.155,
+   "end": 50.029,
+   "fx": [
+    {
+     "on": "bad",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "noor",
+   "text": "You always do, Baba!",
+   "start": 50.349,
+   "end": 51.468,
+   "fx": [
+    {
+     "on": "always",
+     "react": "heart",
+     "react_dur": 2.5,
+     "happy": 9
+    }
+   ]
+  }
+ ]
+}

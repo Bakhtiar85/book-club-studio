@@ -218,11 +218,14 @@ const Captions: React.FC<{ t: number }> = ({ t }) => {
 const VoteCard: React.FC<{ t: number }> = ({ t }) => {
   const v = pop(t, END_AT, 0.5);
   if (v <= 0) return null;
+  const qText = linesData.question.toUpperCase();
+  // shrink-to-fit: the card's text area is ~760px wide; longer questions need a smaller font so they don't overflow it
+  const qFont = Math.max(30, Math.min(66, 1180 / qText.length));
   return (
     <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <g transform={`translate(540 470) scale(${v})`}>
         <rect x="-440" y="-190" width="880" height="380" rx="40" fill="#FFFDF3" stroke="#2A1A12" strokeWidth="8" />
-        <text y="-105" textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize="66" fill="#2A1A12">{linesData.question.toUpperCase()}</text>
+        <text y="-105" textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize={qFont} fill="#2A1A12">{qText}</text>
         <g transform={`translate(-205 10) scale(${1 + 0.04 * Math.sin(t * 6)})`}>
           <rect x="-185" y="-58" width="370" height="116" rx="58" fill="#E86FA0" stroke="#2A1A12" strokeWidth="6" />
           <text y="-2" textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize="44" fill="#FFFFFF">NOOR</text>

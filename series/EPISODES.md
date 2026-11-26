@@ -2,4 +2,5 @@
 
 | # | Book | Part | Status | Published | Views | Votes N/B | URL |
 |---|---|---|---|---|---|---|---|
-| 001 | The Alchemist | Part 1: The Dream | rendered |  |  |  |  |
+| 001 | The Alchemist | Part 1: The Dream | published | 2026-11-22 |  |  | https://youtube.com/shorts/LWXrQSQVk_U?feature=share |
+| 002 | The Alchemist | Part 2: Tangier | rendered |  |  |  |  |

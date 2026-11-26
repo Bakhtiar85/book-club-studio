@@ -152,6 +152,43 @@ export const Child: React.FC<{ t: number }> = ({ t }) => (
   </g>
 );
 
+/** the young Tangier stranger who offers to guide Santiago — a one-scene character, never recurring */
+export const Guide: React.FC<{ t: number; face?: 1 | -1; friendly?: number }> = ({ t, face = 1, friendly = 1 }) => {
+  const tilt = Math.sin(t * 1.6) * 2;
+  return (
+    <g transform={`scale(${face} 1)`}>
+      <ellipse cx="0" cy="6" rx="80" ry="12" fill="#000" opacity="0.16" />
+      {/* legs */}
+      <rect x="-38" y="-120" width="32" height="118" rx="14" fill="#3F6FB5" />
+      <rect x="6" y="-120" width="32" height="118" rx="14" fill="#35609E" />
+      {/* Western shirt */}
+      <path d="M-55 -260 Q0 -280 55 -260 L68 -100 Q0 -84 -68 -100 Z" fill="#E7C877" stroke="#2A1A12" strokeWidth="5" />
+      <path d="M-18 -270 L-10 -110 M18 -270 L10 -110" stroke="#C9A24A" strokeWidth="4" />
+      {/* arms */}
+      <g transform={`translate(-58 -240) rotate(${-10 + Math.sin(t * 2) * 6})`}>
+        <rect x="-16" y="0" width="32" height="100" rx="16" fill="#E7C877" stroke="#2A1A12" strokeWidth="4" />
+        <circle cx="0" cy="104" r="17" fill="#C98E66" stroke="#2A1A12" strokeWidth="3" />
+      </g>
+      <g transform={`translate(58 -240) rotate(${16 - Math.sin(t * 2) * 6})`}>
+        <rect x="-16" y="0" width="32" height="100" rx="16" fill="#E7C877" stroke="#2A1A12" strokeWidth="4" />
+        <circle cx="0" cy="104" r="17" fill="#C98E66" stroke="#2A1A12" strokeWidth="3" />
+      </g>
+      {/* head */}
+      <g transform={`rotate(${tilt} 0 -300)`}>
+        <circle cx="0" cy="-300" r="62" fill="#C98E66" stroke="#2A1A12" strokeWidth="5" />
+        <path d="M-58 -330 Q-50 -365 0 -368 Q50 -365 58 -330 Q40 -350 0 -352 Q-40 -350 -58 -330 Z" fill="#2B2420" />
+        <circle cx="-18" cy="-305" r="6" fill="#2A1A12" />
+        <circle cx="18" cy="-305" r="6" fill="#2A1A12" />
+        {friendly > 0 ? (
+          <path d="M-22 -278 Q0 -258 22 -278" stroke="#2A1A12" strokeWidth="5" fill="none" strokeLinecap="round" />
+        ) : (
+          <path d="M-20 -270 Q0 -278 20 -270" stroke="#2A1A12" strokeWidth="5" fill="none" strokeLinecap="round" />
+        )}
+      </g>
+    </g>
+  );
+};
+
 export const Pyramids: React.FC = () => (
   <g>
     <path d="M-330 0 L-130 -300 L70 0 Z" fill="#F2B866" />
