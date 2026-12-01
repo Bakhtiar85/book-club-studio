@@ -1,29 +1,29 @@
 {
  "book": "The Alchemist",
  "author": "Paulo Coelho",
- "part": "Part 2: Tangier",
- "question": "Is trusting strangers brave or foolish?",
+ "part": "Part 3: The Crystal Merchant",
+ "question": "Go home safe, or keep chasing?",
  "vote": {
-  "noor": "worth the risk",
-  "baba": "too risky"
+  "noor": "keep chasing",
+  "baba": "go home safe"
  },
- "next": "Next: Part 3 · The Crystal Merchant",
+ "next": "Next: Part 4 · The Caravan",
  "book_open": {
   "line": 1,
   "word": "Look"
  },
- "id": "002-alchemist-p2-tangier",
- "duration": 52.088,
+ "id": "003-alchemist-p3-crystal-merchant",
+ "duration": 52.993,
  "lines": [
   {
    "i": 0,
    "who": "baba",
-   "text": "Would you trust a stranger in Tangier, and risk losing everything you own?",
+   "text": "Would you risk a year of your savings, to cross the desert to Egypt?",
    "start": 0.25,
-   "end": 4.546,
+   "end": 3.842,
    "fx": [
     {
-     "on": "Tangier",
+     "on": "Egypt",
      "punch": true,
      "shake": true,
      "react": "?!"
@@ -33,30 +33,30 @@
   {
    "i": 1,
    "who": "noor",
-   "text": "Not just any stranger, Baba. Look!",
-   "start": 4.796,
-   "end": 6.858
+   "text": "Not just chasing, Baba. Look!",
+   "start": 4.092,
+   "end": 5.792
   },
   {
    "i": 2,
    "who": "narrator",
-   "scene": "market",
-   "text": "Santiago finally reaches Tangier, and everything about this new country overwhelms him.",
-   "start": 7.558,
-   "end": 13.136,
-   "ambience": "town"
+   "scene": "clean",
+   "text": "Santiago cleans a crystal merchant's dusty shop window just for a meal, and the old man offers him a job.",
+   "start": 6.492,
+   "end": 13.19,
+   "ambience": "indoor"
   },
   {
    "i": 3,
    "who": "narrator",
-   "scene": "guide",
-   "text": "A friendly young stranger offers to guide him to the pyramids, so Santiago trusts him with all his money.",
-   "start": 13.456,
-   "end": 19.887,
+   "scene": "display",
+   "text": "His idea for a display case outside brings in new customers, and the shop starts to grow.",
+   "start": 13.51,
+   "end": 19.342,
    "ambience": "town",
    "sfx": [
     {
-     "on": "money",
+     "on": "customers",
      "sound": "coins"
     }
    ]
@@ -64,26 +64,26 @@
   {
    "i": 4,
    "who": "narrator",
-   "scene": "robbed",
-   "text": "But in one distracted moment, his new friend disappears completely, and so does the money.",
-   "start": 20.207,
-   "end": 25.714,
+   "scene": "tea",
+   "text": "Then he suggests selling tea in crystal glasses, and the little shop becomes the talk of the town.",
+   "start": 19.662,
+   "end": 25.412,
    "ambience": "town",
    "sfx": [
     {
-     "on": "disappears",
-     "sound": "gasp"
+     "on": "tea",
+     "sound": "clink"
     }
    ]
   },
   {
    "i": 5,
    "who": "narrator",
-   "scene": "alone",
-   "text": "Alone in the empty market as night falls, Santiago weeps, until he feels the old king's two stones still in his pocket.",
-   "start": 26.034,
-   "end": 33.26,
-   "ambience": "night",
+   "scene": "money",
+   "text": "Eleven months later, he finally has enough money to go home, until he finds the old king's two stones in his pocket.",
+   "start": 25.732,
+   "end": 32.718,
+   "ambience": "indoor",
    "sfx": [
     {
      "on": "stones",
@@ -94,42 +94,42 @@
   {
    "i": 6,
    "who": "narrator",
-   "scene": "resolve",
-   "text": "By morning he decides: he will be an adventurer in search of treasure, not the victim of one bad day.",
-   "start": 33.58,
-   "end": 39.806,
-   "ambience": "day",
+   "scene": "desert",
+   "text": "So instead of going home, Santiago decides to spend it all chasing the pyramids across the desert.",
+   "start": 33.038,
+   "end": 38.951,
+   "ambience": "desert",
    "sfx": [
     {
-     "on": "adventurer",
-     "sound": "shimmer"
+     "on": "desert",
+     "sound": "whoosh"
     }
    ]
   },
   {
    "i": 7,
    "who": "baba",
-   "text": "Told you, beta. His new friend vanished with all his money!",
-   "start": 40.306,
-   "end": 43.698,
+   "text": "Fine, his ideas worked. But now he wants to cross an entire desert?",
+   "start": 39.451,
+   "end": 43.798,
    "fx": [
     {
-     "on": "vanished",
+     "on": "desert",
      "punch": true,
      "shake": true,
-     "react": "!"
+     "react": "?!"
     }
    ]
   },
   {
    "i": 8,
    "who": "noor",
-   "text": "But he chose to be brave, not bitter!",
-   "start": 44.018,
-   "end": 45.835,
+   "text": "Told you his ideas would work, Baba!",
+   "start": 44.118,
+   "end": 45.934,
    "fx": [
     {
-     "on": "brave",
+     "on": "ideas",
      "punch": true,
      "react": "stars",
      "happy": 1.2,
@@ -140,12 +140,12 @@
   {
    "i": 9,
    "who": "baba",
-   "text": "Next, a crystal shop. I have a bad feeling about this... again.",
-   "start": 46.155,
-   "end": 50.029,
+   "text": "Next, he needs a guide across the sand. A guide, beta?!",
+   "start": 46.254,
+   "end": 49.708,
    "fx": [
     {
-     "on": "bad",
+     "on": "guide",
      "punch": true,
      "react": "sweat",
      "react_dur": 1.6,
@@ -156,15 +156,16 @@
   {
    "i": 10,
    "who": "noor",
-   "text": "You always do, Baba!",
-   "start": 50.349,
-   "end": 51.468,
+   "text": "This time, it's an Englishman chasing magic!",
+   "start": 50.028,
+   "end": 52.373,
    "fx": [
     {
-     "on": "always",
-     "react": "heart",
-     "react_dur": 2.5,
-     "happy": 9
+     "on": "magic",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.0,
+     "sound": "shimmer"
     }
    ]
   }

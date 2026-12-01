@@ -189,6 +189,40 @@ export const Guide: React.FC<{ t: number; face?: 1 | -1; friendly?: number }> = 
   );
 };
 
+/** the old crystal merchant of Tangier — a one-episode character, never recurring */
+export const CrystalMerchant: React.FC<{ t: number; face?: 1 | -1; pleased?: number }> = ({ t, face = 1, pleased = 0 }) => {
+  const tilt = Math.sin(t * 1.2) * 2;
+  return (
+    <g transform={`scale(${face} 1)`}>
+      <ellipse cx="0" cy="6" rx="86" ry="13" fill="#000" opacity="0.16" />
+      {/* legs */}
+      <rect x="-36" y="-130" width="34" height="128" rx="14" fill="#6B4A2E" />
+      <rect x="4" y="-130" width="34" height="128" rx="14" fill="#5E3F27" />
+      {/* long vest/robe + apron */}
+      <path d="M-60 -290 Q0 -308 60 -290 L74 -110 Q0 -92 -74 -110 Z" fill="#7A5A3C" stroke="#2A1A12" strokeWidth="5" />
+      <path d="M-34 -250 L-26 -100 L26 -100 L34 -250 Q0 -262 -34 -250 Z" fill="#E7DCC4" stroke="#2A1A12" strokeWidth="4" />
+      {/* arms */}
+      <g transform={`translate(-62 -260) rotate(${-8 + Math.sin(t * 1.8) * 5})`}>
+        <rect x="-16" y="0" width="32" height="104" rx="16" fill="#7A5A3C" stroke="#2A1A12" strokeWidth="4" />
+        <circle cx="0" cy="108" r="17" fill="#C98E66" stroke="#2A1A12" strokeWidth="3" />
+      </g>
+      <g transform={`translate(62 -260) rotate(${14 - pleased * 30 - Math.sin(t * 1.8) * 5})`}>
+        <rect x="-16" y="0" width="32" height="104" rx="16" fill="#7A5A3C" stroke="#2A1A12" strokeWidth="4" />
+        <circle cx="0" cy="108" r="17" fill="#C98E66" stroke="#2A1A12" strokeWidth="3" />
+      </g>
+      {/* head — grey hair echoes the old king's, a smaller moustache instead of a full beard */}
+      <g transform={`rotate(${tilt} 0 -310)`}>
+        <circle cx="0" cy="-310" r="64" fill="#C98E66" stroke="#2A1A12" strokeWidth="5" />
+        <path d="M-60 -345 Q-55 -380 0 -384 Q55 -380 60 -345 Q40 -368 0 -370 Q-40 -368 -60 -345 Z" fill="#D9D4CC" />
+        <path d="M-28 -288 Q0 -280 28 -288" stroke="#D9D4CC" strokeWidth="9" fill="none" strokeLinecap="round" />
+        <circle cx="-18" cy="-315" r="6" fill="#2A1A12" />
+        <circle cx="18" cy="-315" r="6" fill="#2A1A12" />
+        <path d={pleased > 0 ? "M-22 -288 Q0 -270 22 -288" : "M-20 -282 Q0 -288 20 -282"} stroke="#2A1A12" strokeWidth="5" fill="none" strokeLinecap="round" />
+      </g>
+    </g>
+  );
+};
+
 export const Pyramids: React.FC = () => (
   <g>
     <path d="M-330 0 L-130 -300 L70 0 Z" fill="#F2B866" />

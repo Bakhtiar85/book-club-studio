@@ -1,0 +1,173 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 3: The Crystal Merchant",
+ "question": "Go home safe, or keep chasing?",
+ "vote": {
+  "noor": "keep chasing",
+  "baba": "go home safe"
+ },
+ "next": "Next: Part 4 · The Caravan",
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "id": "003-alchemist-p3-crystal-merchant",
+ "duration": 52.993,
+ "lines": [
+  {
+   "i": 0,
+   "who": "baba",
+   "text": "Would you risk a year of your savings, to cross the desert to Egypt?",
+   "start": 0.25,
+   "end": 3.842,
+   "fx": [
+    {
+     "on": "Egypt",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "noor",
+   "text": "Not just chasing, Baba. Look!",
+   "start": 4.092,
+   "end": 5.792
+  },
+  {
+   "i": 2,
+   "who": "narrator",
+   "scene": "clean",
+   "text": "Santiago cleans a crystal merchant's dusty shop window just for a meal, and the old man offers him a job.",
+   "start": 6.492,
+   "end": 13.19,
+   "ambience": "indoor"
+  },
+  {
+   "i": 3,
+   "who": "narrator",
+   "scene": "display",
+   "text": "His idea for a display case outside brings in new customers, and the shop starts to grow.",
+   "start": 13.51,
+   "end": 19.342,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "customers",
+     "sound": "coins"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "narrator",
+   "scene": "tea",
+   "text": "Then he suggests selling tea in crystal glasses, and the little shop becomes the talk of the town.",
+   "start": 19.662,
+   "end": 25.412,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "tea",
+     "sound": "clink"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "narrator",
+   "scene": "money",
+   "text": "Eleven months later, he finally has enough money to go home, until he finds the old king's two stones in his pocket.",
+   "start": 25.732,
+   "end": 32.718,
+   "ambience": "indoor",
+   "sfx": [
+    {
+     "on": "stones",
+     "sound": "chime"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "narrator",
+   "scene": "desert",
+   "text": "So instead of going home, Santiago decides to spend it all chasing the pyramids across the desert.",
+   "start": 33.038,
+   "end": 38.951,
+   "ambience": "desert",
+   "sfx": [
+    {
+     "on": "desert",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "baba",
+   "text": "Fine, his ideas worked. But now he wants to cross an entire desert?",
+   "start": 39.451,
+   "end": 43.798,
+   "fx": [
+    {
+     "on": "desert",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "noor",
+   "text": "Told you his ideas would work, Baba!",
+   "start": 44.118,
+   "end": 45.934,
+   "fx": [
+    {
+     "on": "ideas",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.2,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "baba",
+   "text": "Next, he needs a guide across the sand. A guide, beta?!",
+   "start": 46.254,
+   "end": 49.708,
+   "fx": [
+    {
+     "on": "guide",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "noor",
+   "text": "This time, it's an Englishman chasing magic!",
+   "start": 50.028,
+   "end": 52.373,
+   "fx": [
+    {
+     "on": "magic",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.0,
+     "sound": "shimmer"
+    }
+   ]
+  }
+ ]
+}
