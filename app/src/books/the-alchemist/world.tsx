@@ -223,6 +223,41 @@ export const CrystalMerchant: React.FC<{ t: number; face?: 1 | -1; pleased?: num
   );
 };
 
+/** the Englishman — searching for the alchemist; recurs through Part 4 (The Caravan) and Part 5 (The Oasis).
+ * Built to Santiago's own coordinate scale (feet at y=0, ~500 tall) so they read as the same size side by side. */
+export const Englishman: React.FC<{ x?: number; y?: number; s?: number; reading?: boolean }> = ({ x = 0, y = 0, s = 1, reading }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <ellipse cy="10" rx="90" ry="16" fill="#000" opacity="0.16" />
+    {/* legs */}
+    <rect x="-50" y="-190" width="38" height="190" rx="16" fill="#8A7A5C" stroke="#2A1A12" strokeWidth="5" />
+    <rect x="12" y="-190" width="38" height="190" rx="16" fill="#7A6B4E" stroke="#2A1A12" strokeWidth="5" />
+    {/* long khaki coat */}
+    <path d="M-85 -330 Q0 -350 85 -330 L100 -150 Q0 -130 -100 -150 Z" fill="#D8CBA0" stroke="#2A1A12" strokeWidth="6" />
+    {/* satchel strap + bag of books */}
+    <path d="M-60 -320 L70 -160" stroke="#5A3A1E" strokeWidth="10" />
+    <rect x="38" y="-182" width="72" height="60" rx="10" fill="#7A5A3C" stroke="#2A1A12" strokeWidth="5" />
+    {/* arms */}
+    <rect x="-112" y="-300" width="34" height="130" rx="16" fill="#D8CBA0" stroke="#2A1A12" strokeWidth="5" />
+    <circle cx="-95" cy="-168" r="20" fill="#C98E66" stroke="#2A1A12" strokeWidth="4" />
+    <rect x="80" y="-300" width="34" height="100" rx="16" fill="#D8CBA0" stroke="#2A1A12" strokeWidth="5" />
+    <circle cx="97" cy="-198" r="20" fill="#C98E66" stroke="#2A1A12" strokeWidth="4" />
+    {reading && (
+      <g transform="translate(97 -246) rotate(15)">
+        <rect x="-36" y="-26" width="72" height="52" rx="5" fill="#FFFDF3" stroke="#2A1A12" strokeWidth="4" />
+        <path d="M0 -26 L0 26" stroke="#2A1A12" strokeWidth="3" />
+      </g>
+    )}
+    {/* neck + head */}
+    <rect x="-16" y="-370" width="32" height="40" rx="12" fill="#D79E73" />
+    <circle cy="-425" r="68" fill="#C98E66" stroke="#2A1A12" strokeWidth="5" />
+    <circle cx="-20" cy="-428" r="5" fill="#2A1A12" />
+    <circle cx="20" cy="-428" r="5" fill="#2A1A12" />
+    {/* pith helmet */}
+    <path d="M-80 -460 Q0 -500 80 -460 Q78 -430 0 -425 Q-78 -430 -80 -460 Z" fill="#E7DCC4" stroke="#2A1A12" strokeWidth="5" />
+    <ellipse cy="-455" rx="92" ry="16" fill="#E7DCC4" stroke="#2A1A12" strokeWidth="5" />
+  </g>
+);
+
 export const Pyramids: React.FC = () => (
   <g>
     <path d="M-330 0 L-130 -300 L70 0 Z" fill="#F2B866" />
@@ -300,6 +335,7 @@ export const CharacterSheet: React.FC<{ t: number }> = ({ t }) => (
   <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
     <rect width="1080" height="1920" fill="#FFF6E6" />
     <text x="540" y="110" textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize="56" fill="#2A1A12">The Alchemist · characters</text>
+    <g transform="translate(540 300) scale(0.3)"><Englishman /></g><Label x={540} y={330} text="The Englishman" />
     <g transform="translate(270 640)"><Santiago /></g><Label x={270} y={700} text="Santiago" />
     <g transform="translate(270 1240) scale(0.9)"><Santiago walk={0.25} face={-1} /></g><Label x={270} y={1300} text="Santiago · walk" />
     <g transform="translate(800 640)"><OldKing t={t} /></g><Label x={800} y={700} text="The Old King" />

@@ -2,11 +2,11 @@
  "book": "the-alchemist",
  "has_pdf": true,
  "pages": 136,
- "last_episode": "003-alchemist-p3-crystal-merchant",
- "covered_to_page": 54,
- "next_start_page": 55,
- "last_event": "Cleans crystal for a meal, his ideas (display case, tea in crystal) grow the shop; after 11 months has money to go home but decides to chase the pyramids instead",
- "next_hint": "Joins a caravan across the Sahara, meets the Englishman searching for the alchemist",
+ "last_episode": "004-alchemist-p4-caravan",
+ "covered_to_page": 71,
+ "next_start_page": 72,
+ "last_event": "Joins a caravan across the Sahara, meets the Englishman searching for a legendary alchemist, learns omens, tribal war forces the caravan dark at night, arrives at the vast oasis of Al-Fayoum",
+ "next_hint": "Meets Fatima at the oasis well; vision of hawks warns of an attack; the alchemist appears",
  "history": [
   {
    "episode": "001-alchemist-p1-the-dream",
@@ -25,6 +25,12 @@
    "pages": "42-54",
    "event": "Cleans crystal for a meal, his ideas (display case, tea in crystal) grow the shop; after 11 months has money to go home but decides to chase the pyramids instead",
    "date": "2026-12-01"
+  },
+  {
+   "episode": "004-alchemist-p4-caravan",
+   "pages": "55-71",
+   "event": "Joins a caravan across the Sahara, meets the Englishman searching for a legendary alchemist, learns omens, tribal war forces the caravan dark at night, arrives at the vast oasis of Al-Fayoum",
+   "date": "2026-12-04"
   }
  ]
 }

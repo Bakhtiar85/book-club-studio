@@ -1,7 +1,9 @@
 {
  "id": "003-alchemist-p3-crystal-merchant",
  "book": "the-alchemist",
- "status": "rendered",
+ "status": "published",
  "created": "2026-11-26",
- "rendered_at": "2026-12-01"
+ "rendered_at": "2026-12-01",
+ "published_on": "2026-12-01",
+ "url": "https://youtube.com/shorts/SQc_UpzlgOA?feature=share"
 }

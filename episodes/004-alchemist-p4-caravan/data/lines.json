@@ -1,0 +1,166 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 4: The Caravan",
+ "question": "Learn from books or from life?",
+ "vote": {
+  "noor": "life and omens",
+  "baba": "trust the books"
+ },
+ "next": "Next: Part 5 · The Oasis",
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "id": "004-alchemist-p4-caravan",
+ "duration": 53.473,
+ "lines": [
+  {
+   "i": 0,
+   "who": "baba",
+   "text": "Would you risk your life crossing the Sahara, to trust a man two hundred years old?",
+   "start": 0.25,
+   "end": 4.989,
+   "fx": [
+    {
+     "on": "risk",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "noor",
+   "text": "This stranger's different, Baba. Look!",
+   "start": 5.239,
+   "end": 7.291
+  },
+  {
+   "i": 2,
+   "who": "narrator",
+   "scene": "caravan",
+   "text": "Santiago joins a huge caravan crossing the Sahara, bound for a hidden oasis called Al-Fayoum.",
+   "start": 7.991,
+   "end": 14.484,
+   "ambience": "desert"
+  },
+  {
+   "i": 3,
+   "who": "narrator",
+   "scene": "englishman",
+   "text": "On board, he meets an Englishman who has crossed the world searching for a legendary alchemist.",
+   "start": 14.804,
+   "end": 20.157,
+   "ambience": "desert"
+  },
+  {
+   "i": 4,
+   "who": "narrator",
+   "scene": "omens",
+   "text": "While the Englishman studies his thick books, Santiago learns to read the wind and the stars instead.",
+   "start": 20.477,
+   "end": 26.527,
+   "ambience": "desert",
+   "sfx": [
+    {
+     "on": "stars",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "narrator",
+   "scene": "war",
+   "text": "Then rumors of tribal war spread, and the caravan goes dark, lighting no fires at night.",
+   "start": 26.847,
+   "end": 32.547,
+   "ambience": "night",
+   "sfx": [
+    {
+     "on": "war",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "narrator",
+   "scene": "oasis",
+   "text": "At last, they reach the oasis of Al-Fayoum, bigger and more magical than any city Santiago has ever seen.",
+   "start": 32.867,
+   "end": 39.491,
+   "ambience": "desert",
+   "sfx": [
+    {
+     "on": "magical",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "baba",
+   "text": "He carries suitcases of books across a desert. That's how you learn, beta.",
+   "start": 39.991,
+   "end": 44.454,
+   "fx": [
+    {
+     "on": "books",
+     "punch": true,
+     "shake": true,
+     "react": "!"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "noor",
+   "text": "Santiago learns more from the wind and the stars!",
+   "start": 44.774,
+   "end": 47.148,
+   "fx": [
+    {
+     "on": "stars",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.2,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "baba",
+   "text": "Next, a magic oasis. I still don't trust that word.",
+   "start": 47.468,
+   "end": 50.674,
+   "fx": [
+    {
+     "on": "magic",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "noor",
+   "text": "Something tells me this oasis is special!",
+   "start": 50.994,
+   "end": 52.853,
+   "fx": [
+    {
+     "on": "special",
+     "react": "heart",
+     "react_dur": 2.5,
+     "happy": 2.5
+    }
+   ]
+  }
+ ]
+}
