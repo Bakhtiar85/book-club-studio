@@ -2,11 +2,11 @@
  "book": "the-alchemist",
  "has_pdf": true,
  "pages": 136,
- "last_episode": "004-alchemist-p4-caravan",
- "covered_to_page": 71,
- "next_start_page": 72,
- "last_event": "Joins a caravan across the Sahara, meets the Englishman searching for a legendary alchemist, learns omens, tribal war forces the caravan dark at night, arrives at the vast oasis of Al-Fayoum",
- "next_hint": "Meets Fatima at the oasis well; vision of hawks warns of an attack; the alchemist appears",
+ "last_episode": "005-alchemist-p5-the-oasis",
+ "covered_to_page": 88,
+ "next_start_page": 89,
+ "last_event": "Falls in love with Fatima at the oasis well; she tells him to keep chasing his dream; a vision of hawks warns of an attack; he warns the chieftains; a masked horseman tests him at swordpoint -- Santiago has met the alchemist",
+ "next_hint": "The battle and the chieftain's reward, then Santiago properly meets the alchemist in his tent",
  "history": [
   {
    "episode": "001-alchemist-p1-the-dream",
@@ -31,6 +31,12 @@
    "pages": "55-71",
    "event": "Joins a caravan across the Sahara, meets the Englishman searching for a legendary alchemist, learns omens, tribal war forces the caravan dark at night, arrives at the vast oasis of Al-Fayoum",
    "date": "2026-12-04"
+  },
+  {
+   "episode": "005-alchemist-p5-the-oasis",
+   "pages": "72-88",
+   "event": "Falls in love with Fatima at the oasis well; she tells him to keep chasing his dream; a vision of hawks warns of an attack; he warns the chieftains; a masked horseman tests him at swordpoint -- Santiago has met the alchemist",
+   "date": "2026-12-08"
   }
  ]
 }

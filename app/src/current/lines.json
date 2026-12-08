@@ -1,29 +1,29 @@
 {
  "book": "The Alchemist",
  "author": "Paulo Coelho",
- "part": "Part 4: The Caravan",
- "question": "Learn from books or from life?",
+ "part": "Part 5: The Oasis",
+ "question": "Follow your heart or stay where you're loved?",
  "vote": {
-  "noor": "life and omens",
-  "baba": "trust the books"
+  "noor": "follow your heart",
+  "baba": "stay where loved"
  },
- "next": "Next: Part 5 · The Oasis",
+ "next": "Next: Part 6 · The Alchemist",
  "book_open": {
   "line": 1,
   "word": "Look"
  },
- "id": "004-alchemist-p4-caravan",
- "duration": 53.473,
+ "id": "005-alchemist-p5-the-oasis",
+ "duration": 51.279,
  "lines": [
   {
    "i": 0,
    "who": "baba",
-   "text": "Would you risk your life crossing the Sahara, to trust a man two hundred years old?",
+   "text": "Would you leave the woman you love, for the Pyramids' treasure you've never seen?",
    "start": 0.25,
-   "end": 4.989,
+   "end": 4.231,
    "fx": [
     {
-     "on": "risk",
+     "on": "leave",
      "punch": true,
      "shake": true,
      "react": "?!"
@@ -33,82 +33,82 @@
   {
    "i": 1,
    "who": "noor",
-   "text": "This stranger's different, Baba. Look!",
-   "start": 5.239,
-   "end": 7.291
+   "text": "She's not just any woman, Baba. Look!",
+   "start": 4.481,
+   "end": 6.545
   },
   {
    "i": 2,
    "who": "narrator",
-   "scene": "caravan",
-   "text": "Santiago joins a huge caravan crossing the Sahara, bound for a hidden oasis called Al-Fayoum.",
-   "start": 7.991,
-   "end": 14.484,
-   "ambience": "desert"
+   "scene": "fatima_well",
+   "text": "At the oasis well, Santiago falls in love with a desert girl named Fatima.",
+   "start": 7.245,
+   "end": 12.278,
+   "ambience": "desert",
+   "sfx": [
+    {
+     "on": "love",
+     "sound": "chime"
+    }
+   ]
   },
   {
    "i": 3,
    "who": "narrator",
-   "scene": "englishman",
-   "text": "On board, he meets an Englishman who has crossed the world searching for a legendary alchemist.",
-   "start": 14.804,
-   "end": 20.157,
+   "scene": "fatima_blessing",
+   "text": "But Fatima tells him to keep chasing his treasure, not to stay for her. Love, she says, needs no ownership.",
+   "start": 12.598,
+   "end": 19.077,
    "ambience": "desert"
   },
   {
    "i": 4,
    "who": "narrator",
-   "scene": "omens",
-   "text": "While the Englishman studies his thick books, Santiago learns to read the wind and the stars instead.",
-   "start": 20.477,
-   "end": 26.527,
+   "scene": "hawks_vision",
+   "text": "Watching desert hawks one evening, Santiago has a sudden vision: warriors attacking the oasis.",
+   "start": 19.397,
+   "end": 25.748,
    "ambience": "desert",
    "sfx": [
     {
-     "on": "stars",
-     "sound": "shimmer"
+     "on": "vision",
+     "sound": "gasp"
     }
    ]
   },
   {
    "i": 5,
    "who": "narrator",
-   "scene": "war",
-   "text": "Then rumors of tribal war spread, and the caravan goes dark, lighting no fires at night.",
-   "start": 26.847,
-   "end": 32.547,
-   "ambience": "night",
-   "sfx": [
-    {
-     "on": "war",
-     "sound": "dundun"
-    }
-   ]
+   "scene": "chieftain",
+   "text": "He warns the tribal chieftains, who decide to trust the omen and prepare for battle.",
+   "start": 26.069,
+   "end": 31.239,
+   "ambience": "indoor"
   },
   {
    "i": 6,
    "who": "narrator",
-   "scene": "oasis",
-   "text": "At last, they reach the oasis of Al-Fayoum, bigger and more magical than any city Santiago has ever seen.",
-   "start": 32.867,
-   "end": 39.491,
-   "ambience": "desert",
+   "scene": "alchemist_appears",
+   "text": "That night, a masked horseman tests him at swordpoint, and Santiago realizes: he has finally met the alchemist.",
+   "start": 31.559,
+   "end": 38.56,
+   "ambience": "night",
    "sfx": [
     {
-     "on": "magical",
-     "sound": "shimmer"
+     "on": "alchemist",
+     "sound": "dundun"
     }
    ]
   },
   {
    "i": 7,
    "who": "baba",
-   "text": "He carries suitcases of books across a desert. That's how you learn, beta.",
-   "start": 39.991,
-   "end": 44.454,
+   "text": "She tells him to leave her? Stay where you're loved, beta!",
+   "start": 39.06,
+   "end": 41.871,
    "fx": [
     {
-     "on": "books",
+     "on": "loved",
      "punch": true,
      "shake": true,
      "react": "!"
@@ -118,14 +118,14 @@
   {
    "i": 8,
    "who": "noor",
-   "text": "Santiago learns more from the wind and the stars!",
-   "start": 44.774,
-   "end": 47.148,
+   "text": "No, Baba. Real love means letting him follow his heart!",
+   "start": 42.191,
+   "end": 45.241,
    "fx": [
     {
-     "on": "stars",
+     "on": "heart",
      "punch": true,
-     "react": "stars",
+     "react": "heart",
      "happy": 1.2,
      "sound": "shimmer"
     }
@@ -134,9 +134,9 @@
   {
    "i": 9,
    "who": "baba",
-   "text": "Next, a magic oasis. I still don't trust that word.",
-   "start": 47.468,
-   "end": 50.674,
+   "text": "Next, he finally meets this 'alchemist.' More magic, I bet.",
+   "start": 45.561,
+   "end": 49.18,
    "fx": [
     {
      "on": "magic",
@@ -150,12 +150,12 @@
   {
    "i": 10,
    "who": "noor",
-   "text": "Something tells me this oasis is special!",
-   "start": 50.994,
-   "end": 52.853,
+   "text": "Hearts don't lie, Baba!",
+   "start": 49.5,
+   "end": 50.659,
    "fx": [
     {
-     "on": "special",
+     "on": "Hearts",
      "react": "heart",
      "react_dur": 2.5,
      "happy": 2.5

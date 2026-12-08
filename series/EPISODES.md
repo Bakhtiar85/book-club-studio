@@ -5,4 +5,5 @@
 | 001 | The Alchemist | Part 1: The Dream | published | 2026-11-22 |  |  | https://youtube.com/shorts/LWXrQSQVk_U?feature=share |
 | 002 | The Alchemist | Part 2: Tangier | published | 2026-11-26 |  |  | https://youtube.com/shorts/_VXzno2HHfg?feature=share |
 | 003 | The Alchemist | Part 3: The Crystal Merchant | published | 2026-12-01 |  |  | https://youtube.com/shorts/SQc_UpzlgOA?feature=share |
-| 004 | The Alchemist | Part 4: The Caravan | rendered |  |  |  |  |
+| 004 | The Alchemist | Part 4: The Caravan | published | 2026-12-04 |  |  | https://youtube.com/shorts/l47wdqvK9Mg |
+| 005 | The Alchemist | Part 5: The Oasis | rendered |  |  |  |  |

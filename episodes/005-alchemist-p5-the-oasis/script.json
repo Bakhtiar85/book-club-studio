@@ -1,0 +1,154 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 5: The Oasis",
+ "question": "Follow your heart or stay where you're loved?",
+ "vote": {
+  "noor": "follow your heart",
+  "baba": "stay where loved"
+ },
+ "next": "Next: Part 6 · The Alchemist",
+ "source": {
+  "book": "the-alchemist",
+  "pages": "72-88",
+  "ends_at": "A masked horseman tests Santiago at swordpoint by moonlight, and Santiago realizes: he has finally met the alchemist"
+ },
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "speakers": {
+  "baba": {
+   "voice": "am_fenrir",
+   "speed": 0.95
+  },
+  "noor": {
+   "voice": "af_heart",
+   "speed": 0.94,
+   "pitch": 1.13
+  },
+  "narrator": {
+   "voice": "bm_fable",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "baba",
+   "text": "Would you leave the woman you love, for the Pyramids' treasure you've never seen?",
+   "gap": 0.25,
+   "fx": [
+    {
+     "on": "leave",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "She's not just any woman, Baba. Look!",
+   "gap": 0.7
+  },
+  {
+   "who": "narrator",
+   "scene": "fatima_well",
+   "ambience": "desert",
+   "text": "At the oasis well, Santiago falls in love with a desert girl named Fatima.",
+   "sfx": [
+    {
+     "on": "love",
+     "sound": "chime"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "fatima_blessing",
+   "ambience": "desert",
+   "text": "But Fatima tells him to keep chasing his treasure, not to stay for her. Love, she says, needs no ownership."
+  },
+  {
+   "who": "narrator",
+   "scene": "hawks_vision",
+   "ambience": "desert",
+   "text": "Watching desert hawks one evening, Santiago has a sudden vision: warriors attacking the oasis.",
+   "sfx": [
+    {
+     "on": "vision",
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "chieftain",
+   "ambience": "indoor",
+   "text": "He warns the tribal chieftains, who decide to trust the omen and prepare for battle."
+  },
+  {
+   "who": "narrator",
+   "scene": "alchemist_appears",
+   "ambience": "night",
+   "text": "That night, a masked horseman tests him at swordpoint, and Santiago realizes: he has finally met the alchemist.",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "on": "alchemist",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "She tells him to leave her? Stay where you're loved, beta!",
+   "fx": [
+    {
+     "on": "loved",
+     "punch": true,
+     "shake": true,
+     "react": "!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "No, Baba. Real love means letting him follow his heart!",
+   "fx": [
+    {
+     "on": "heart",
+     "punch": true,
+     "react": "heart",
+     "happy": 1.2,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "Next, he finally meets this 'alchemist.' More magic, I bet.",
+   "fx": [
+    {
+     "on": "magic",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "Hearts don't lie, Baba!",
+   "fx": [
+    {
+     "on": "Hearts",
+     "react": "heart",
+     "react_dur": 2.5,
+     "happy": 2.5
+    }
+   ]
+  }
+ ]
+}

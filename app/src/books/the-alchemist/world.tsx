@@ -258,6 +258,34 @@ export const Englishman: React.FC<{ x?: number; y?: number; s?: number; reading?
   </g>
 );
 
+/** Fatima, the desert girl Santiago falls in love with at the oasis — one-episode only, never recurring after Part 5.
+ * Built to Santiago's own coordinate scale (feet at y=0, ~490 tall). */
+export const Fatima: React.FC<{ x?: number; y?: number; s?: number; face?: 1 | -1 }> = ({ x = 0, y = 0, s = 1, face = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${face * s} ${s})`}>
+    <ellipse cy="10" rx="80" ry="14" fill="#000" opacity="0.16" />
+    {/* long desert dress */}
+    <path d="M-70 -310 Q0 -330 70 -310 L92 0 Q0 18 -92 0 Z" fill="#5B3A8A" stroke="#2A1A12" strokeWidth="6" />
+    <path d="M-50 -300 L-62 0 M50 -300 L62 0" stroke="#7A5AA8" strokeWidth="6" fill="none" />
+    {/* arm holding the water vessel on her shoulder */}
+    <rect x="30" y="-320" width="30" height="110" rx="14" fill="#5B3A8A" stroke="#2A1A12" strokeWidth="5" />
+    <circle cx="45" cy="-224" r="18" fill="#C98E66" stroke="#2A1A12" strokeWidth="4" />
+    <g transform="translate(55 -380)">
+      <path d="M-30 10 Q-34 -40 0 -46 Q34 -40 30 10 Q0 24 -30 10 Z" fill="#C9A26B" stroke="#2A1A12" strokeWidth="5" />
+    </g>
+    {/* other arm */}
+    <rect x="-62" y="-300" width="28" height="100" rx="14" fill="#5B3A8A" stroke="#2A1A12" strokeWidth="5" />
+    <circle cx="-48" cy="-204" r="17" fill="#C98E66" stroke="#2A1A12" strokeWidth="4" />
+    {/* head + veil, face uncovered */}
+    <circle cy="-385" r="70" fill="#C98E66" stroke="#2A1A12" strokeWidth="5" />
+    <path d="M-85 -420 Q0 -470 85 -420 Q84 -330 55 -280 Q75 -380 40 -430 Q0 -450 -40 -430 Q-75 -380 -55 -280 Q-84 -330 -85 -420 Z" fill="#E7DCC4" stroke="#2A1A12" strokeWidth="5" />
+    <ellipse cx="-24" cy="-390" rx="9" ry="12" fill="#2A1A12" />
+    <ellipse cx="22" cy="-390" rx="9" ry="12" fill="#2A1A12" />
+    <path d="M-30 -345 Q0 -325 28 -345" stroke="#2A1A12" strokeWidth="5" fill="none" strokeLinecap="round" />
+    <ellipse cx="-50" cy="-355" rx="12" ry="8" fill="#F08A9A" opacity="0.5" />
+    <ellipse cx="48" cy="-355" rx="12" ry="8" fill="#F08A9A" opacity="0.5" />
+  </g>
+);
+
 export const Pyramids: React.FC = () => (
   <g>
     <path d="M-330 0 L-130 -300 L70 0 Z" fill="#F2B866" />

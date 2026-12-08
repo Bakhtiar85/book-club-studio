@@ -1,7 +1,9 @@
 {
  "id": "004-alchemist-p4-caravan",
  "book": "the-alchemist",
- "status": "rendered",
+ "status": "published",
  "created": "2026-12-03",
- "rendered_at": "2026-12-04"
+ "rendered_at": "2026-12-04",
+ "published_on": "2026-12-04",
+ "url": "https://youtube.com/shorts/l47wdqvK9Mg"
 }
