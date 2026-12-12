@@ -9,9 +9,12 @@ Status: ✅ done · 🎬 rendered · 📝 next up · ⏳ later. **Verify every d
 | 3 | The Crystal Merchant | 42–54 | Works for a struggling crystal merchant; his ideas (display case, tea in crystal glasses) grow the shop; the merchant's own unlived dream of the pilgrimage to Mecca; after about a year Santiago has money to go home… | Go home safe, or keep chasing? | 🎬 |
 | 4 | The Caravan | 55–71 | Joins a caravan across the Sahara; meets the Englishman searching for the alchemist; learns to read omens; tribal wars in the desert; arrives at the oasis | Learn from books or from life? | 🎬 |
 | 5 | The Oasis | 72–88 | The oasis of Al-Fayoum; meets Fatima; vision of hawks warns of an attack; the chieftain listens; a masked horseman tests him — the alchemist appears | Follow your heart or stay where you're loved? | 🎬 |
-| 6 | The Alchemist | 89–116 | The battle and the chieftain's reward; Santiago properly meets the alchemist in his tent; travels with him, learning to listen to his heart; captured by warriors; must turn himself into the wind | Can you really "become the wind"? | 📝 |
-| 7 | The Treasure | 117–125 | Reaches the pyramids, digs, is beaten by refugees; their leader mocks his own dream of a treasure under a sycamore in a ruined church in Spain; Santiago goes home and finds it | Was the journey the real treasure? | ⏳ |
-| 8 | Finale | — | Recap of the whole journey; Noor and Baba's final verdict; season scoreboard; viewers vote on the next book (2–3 options) | Was it worth it? | ⏳ |
+| 6 | Farewell to Fatima | 89–95 | The alchemist welcomes Santiago into his tent; grabs a venomous cobra bare-handed (life in the desert); offers to guide him across the desert; Santiago chooses to go, and says goodbye to Fatima before dawn | Does leaving prove love, or does staying? | 🎬 |
+| 7 | Trial by the Tribe | 96–116 | The desert journey; learning to listen to his heart; captured by tribesmen as suspected spies; given three days to prove he can turn himself into the wind, or die | Can you really "become the wind"? | 📝 |
+| 8 | The Treasure | 117–125 | The alchemist turns lead into gold at a monastery, then they part ways; Santiago reaches the pyramids alone, digs, is beaten by refugees; their leader mocks his own dream of a treasure under a sycamore in a ruined church in Spain; Santiago goes home and finds it | Was the journey the real treasure? | ⏳ |
+| 9 | Finale | — | Recap of the whole journey; Noor and Baba's final verdict; season scoreboard; viewers vote on the next book (2–3 options) | Was it worth it? | ⏳ |
+
+Originally planned as 8 parts + Finale; pages 89-117 turned out to hold three distinct arcs (alchemist's introduction/Fatima farewell, the heart-philosophy/capture/wind-transformation climax, and the monastery gold demonstration), too much even for this show's usual compression — split into Parts 6-7 (with the gold demonstration folded into Part 8's opening instead), expanding to 9 parts + Finale. The bible explicitly allows this ("if a book needs more parts, it can run into the next month").
 
 Pages are approximate (chapter breaks weren't printed in this edition — located by searching the extracted text for each part's key scene); treat them as a starting point and adjust per part if the natural stopping point lands a page or two off.
 
@@ -33,3 +36,4 @@ After the Finale: `/compile-book the-alchemist`, which makes the long video for 
 | The Crystal Merchant | old shopkeeper, grey hair and moustache (echoes the Old King's), long robe + apron, one-episode only — never recurring | robe `#7A5A3C`, apron `#E7DCC4` |
 | The Englishman | khaki explorer's coat, pith helmet, satchel of alchemy books — recurs through Parts 4-5 (The Caravan, The Oasis), searching for the alchemist | coat `#D8CBA0`, helmet `#E7DCC4` |
 | Fatima | desert girl, purple dress, cream veil (face uncovered), carries a water vessel — one-episode only (Part 5), never recurring on screen again | dress `#5B3A8A`, veil `#E7DCC4` |
+| The Alchemist | masked rider, dark robes, turban + face veil (only eyes show — his actual look, never unmasked in the book), falcon on his left shoulder — recurs through Parts 6-8 | robes `#1A1620`, turban `#14121C` |

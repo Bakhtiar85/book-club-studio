@@ -1,0 +1,1073 @@
+[
+ {
+  "w": "Would",
+  "line": 0,
+  "who": "baba",
+  "s": 0.25,
+  "e": 0.518
+ },
+ {
+  "w": "you",
+  "line": 0,
+  "who": "baba",
+  "s": 0.565,
+  "e": 0.743
+ },
+ {
+  "w": "risk",
+  "line": 0,
+  "who": "baba",
+  "s": 0.775,
+  "e": 0.998
+ },
+ {
+  "w": "a",
+  "line": 0,
+  "who": "baba",
+  "s": 1.037,
+  "e": 1.126
+ },
+ {
+  "w": "venomous",
+  "line": 0,
+  "who": "baba",
+  "s": 1.142,
+  "e": 1.544
+ },
+ {
+  "w": "cobra",
+  "line": 0,
+  "who": "baba",
+  "s": 1.615,
+  "e": 1.882
+ },
+ {
+  "w": "bite",
+  "line": 0,
+  "who": "baba",
+  "s": 1.929,
+  "e": 2.152
+ },
+ {
+  "w": "in",
+  "line": 0,
+  "who": "baba",
+  "s": 2.192,
+  "e": 2.326
+ },
+ {
+  "w": "the",
+  "line": 0,
+  "who": "baba",
+  "s": 2.349,
+  "e": 2.528
+ },
+ {
+  "w": "Sahara,",
+  "line": 0,
+  "who": "baba",
+  "s": 2.559,
+  "e": 3.05
+ },
+ {
+  "w": "with",
+  "line": 0,
+  "who": "baba",
+  "s": 3.136,
+  "e": 3.359
+ },
+ {
+  "w": "your",
+  "line": 0,
+  "who": "baba",
+  "s": 3.399,
+  "e": 3.622
+ },
+ {
+  "w": "bare",
+  "line": 0,
+  "who": "baba",
+  "s": 3.661,
+  "e": 3.884
+ },
+ {
+  "w": "hand?",
+  "line": 0,
+  "who": "baba",
+  "s": 3.924,
+  "e": 4.325
+ },
+ {
+  "w": "It's",
+  "line": 1,
+  "who": "noor",
+  "s": 4.646,
+  "e": 4.795
+ },
+ {
+  "w": "how",
+  "line": 1,
+  "who": "noor",
+  "s": 4.821,
+  "e": 4.97
+ },
+ {
+  "w": "he",
+  "line": 1,
+  "who": "noor",
+  "s": 4.996,
+  "e": 5.107
+ },
+ {
+  "w": "proves",
+  "line": 1,
+  "who": "noor",
+  "s": 5.127,
+  "e": 5.387
+ },
+ {
+  "w": "himself,",
+  "line": 1,
+  "who": "noor",
+  "s": 5.433,
+  "e": 5.879
+ },
+ {
+  "w": "Baba.",
+  "line": 1,
+  "who": "noor",
+  "s": 5.958,
+  "e": 6.292
+ },
+ {
+  "w": "Look!",
+  "line": 1,
+  "who": "noor",
+  "s": 6.351,
+  "e": 6.686
+ },
+ {
+  "w": "That",
+  "line": 2,
+  "who": "narrator",
+  "s": 7.445,
+  "e": 7.693
+ },
+ {
+  "w": "night,",
+  "line": 2,
+  "who": "narrator",
+  "s": 7.737,
+  "e": 8.232
+ },
+ {
+  "w": "the",
+  "line": 2,
+  "who": "narrator",
+  "s": 8.32,
+  "e": 8.518
+ },
+ {
+  "w": "masked",
+  "line": 2,
+  "who": "narrator",
+  "s": 8.553,
+  "e": 8.9
+ },
+ {
+  "w": "alchemist",
+  "line": 2,
+  "who": "narrator",
+  "s": 8.961,
+  "e": 9.457
+ },
+ {
+  "w": "finally",
+  "line": 2,
+  "who": "narrator",
+  "s": 9.545,
+  "e": 9.941
+ },
+ {
+  "w": "welcomes",
+  "line": 2,
+  "who": "narrator",
+  "s": 10.011,
+  "e": 10.457
+ },
+ {
+  "w": "Santiago",
+  "line": 2,
+  "who": "narrator",
+  "s": 10.536,
+  "e": 10.982
+ },
+ {
+  "w": "into",
+  "line": 2,
+  "who": "narrator",
+  "s": 11.061,
+  "e": 11.309
+ },
+ {
+  "w": "his",
+  "line": 2,
+  "who": "narrator",
+  "s": 11.353,
+  "e": 11.551
+ },
+ {
+  "w": "tent,",
+  "line": 2,
+  "who": "narrator",
+  "s": 11.586,
+  "e": 12.032
+ },
+ {
+  "w": "for",
+  "line": 2,
+  "who": "narrator",
+  "s": 12.111,
+  "e": 12.309
+ },
+ {
+  "w": "food",
+  "line": 2,
+  "who": "narrator",
+  "s": 12.344,
+  "e": 12.592
+ },
+ {
+  "w": "and",
+  "line": 2,
+  "who": "narrator",
+  "s": 12.636,
+  "e": 12.834
+ },
+ {
+  "w": "wine",
+  "line": 2,
+  "who": "narrator",
+  "s": 12.869,
+  "e": 13.117
+ },
+ {
+  "w": "by",
+  "line": 2,
+  "who": "narrator",
+  "s": 13.161,
+  "e": 13.31
+ },
+ {
+  "w": "the",
+  "line": 2,
+  "who": "narrator",
+  "s": 13.336,
+  "e": 13.534
+ },
+ {
+  "w": "fire.",
+  "line": 2,
+  "who": "narrator",
+  "s": 13.569,
+  "e": 14.015
+ },
+ {
+  "w": "Together",
+  "line": 3,
+  "who": "narrator",
+  "s": 14.414,
+  "e": 14.835
+ },
+ {
+  "w": "they",
+  "line": 3,
+  "who": "narrator",
+  "s": 14.909,
+  "e": 15.143
+ },
+ {
+  "w": "search",
+  "line": 3,
+  "who": "narrator",
+  "s": 15.184,
+  "e": 15.512
+ },
+ {
+  "w": "the",
+  "line": 3,
+  "who": "narrator",
+  "s": 15.57,
+  "e": 15.757
+ },
+ {
+  "w": "dunes,",
+  "line": 3,
+  "who": "narrator",
+  "s": 15.79,
+  "e": 16.258
+ },
+ {
+  "w": "and",
+  "line": 3,
+  "who": "narrator",
+  "s": 16.34,
+  "e": 16.527
+ },
+ {
+  "w": "the",
+  "line": 3,
+  "who": "narrator",
+  "s": 16.56,
+  "e": 16.747
+ },
+ {
+  "w": "alchemist",
+  "line": 3,
+  "who": "narrator",
+  "s": 16.78,
+  "e": 17.248
+ },
+ {
+  "w": "grabs",
+  "line": 3,
+  "who": "narrator",
+  "s": 17.331,
+  "e": 17.611
+ },
+ {
+  "w": "a",
+  "line": 3,
+  "who": "narrator",
+  "s": 17.661,
+  "e": 17.754
+ },
+ {
+  "w": "venomous",
+  "line": 3,
+  "who": "narrator",
+  "s": 17.771,
+  "e": 18.192
+ },
+ {
+  "w": "cobra",
+  "line": 3,
+  "who": "narrator",
+  "s": 18.266,
+  "e": 18.547
+ },
+ {
+  "w": "with",
+  "line": 3,
+  "who": "narrator",
+  "s": 18.596,
+  "e": 18.83
+ },
+ {
+  "w": "his",
+  "line": 3,
+  "who": "narrator",
+  "s": 18.872,
+  "e": 19.059
+ },
+ {
+  "w": "bare",
+  "line": 3,
+  "who": "narrator",
+  "s": 19.092,
+  "e": 19.326
+ },
+ {
+  "w": "hand.",
+  "line": 3,
+  "who": "narrator",
+  "s": 19.367,
+  "e": 19.788
+ },
+ {
+  "w": "Life",
+  "line": 3,
+  "who": "narrator",
+  "s": 19.862,
+  "e": 20.096
+ },
+ {
+  "w": "in",
+  "line": 3,
+  "who": "narrator",
+  "s": 20.137,
+  "e": 20.278
+ },
+ {
+  "w": "the",
+  "line": 3,
+  "who": "narrator",
+  "s": 20.303,
+  "e": 20.49
+ },
+ {
+  "w": "desert.",
+  "line": 3,
+  "who": "narrator",
+  "s": 20.523,
+  "e": 21.037
+ },
+ {
+  "w": "The",
+  "line": 4,
+  "who": "narrator",
+  "s": 21.448,
+  "e": 21.642
+ },
+ {
+  "w": "alchemist",
+  "line": 4,
+  "who": "narrator",
+  "s": 21.677,
+  "e": 22.163
+ },
+ {
+  "w": "offers",
+  "line": 4,
+  "who": "narrator",
+  "s": 22.248,
+  "e": 22.589
+ },
+ {
+  "w": "to",
+  "line": 4,
+  "who": "narrator",
+  "s": 22.649,
+  "e": 22.794
+ },
+ {
+  "w": "guide",
+  "line": 4,
+  "who": "narrator",
+  "s": 22.82,
+  "e": 23.112
+ },
+ {
+  "w": "him",
+  "line": 4,
+  "who": "narrator",
+  "s": 23.163,
+  "e": 23.358
+ },
+ {
+  "w": "across",
+  "line": 4,
+  "who": "narrator",
+  "s": 23.392,
+  "e": 23.732
+ },
+ {
+  "w": "the",
+  "line": 4,
+  "who": "narrator",
+  "s": 23.792,
+  "e": 23.986
+ },
+ {
+  "w": "desert,",
+  "line": 4,
+  "who": "narrator",
+  "s": 24.021,
+  "e": 24.555
+ },
+ {
+  "w": "but",
+  "line": 4,
+  "who": "narrator",
+  "s": 24.65,
+  "e": 24.844
+ },
+ {
+  "w": "Santiago",
+  "line": 4,
+  "who": "narrator",
+  "s": 24.878,
+  "e": 25.316
+ },
+ {
+  "w": "wants",
+  "line": 4,
+  "who": "narrator",
+  "s": 25.393,
+  "e": 25.684
+ },
+ {
+  "w": "to",
+  "line": 4,
+  "who": "narrator",
+  "s": 25.736,
+  "e": 25.882
+ },
+ {
+  "w": "stay",
+  "line": 4,
+  "who": "narrator",
+  "s": 25.907,
+  "e": 26.15
+ },
+ {
+  "w": "at",
+  "line": 4,
+  "who": "narrator",
+  "s": 26.193,
+  "e": 26.339
+ },
+ {
+  "w": "the",
+  "line": 4,
+  "who": "narrator",
+  "s": 26.365,
+  "e": 26.559
+ },
+ {
+  "w": "oasis,",
+  "line": 4,
+  "who": "narrator",
+  "s": 26.594,
+  "e": 27.079
+ },
+ {
+  "w": "with",
+  "line": 4,
+  "who": "narrator",
+  "s": 27.165,
+  "e": 27.408
+ },
+ {
+  "w": "Fatima.",
+  "line": 4,
+  "who": "narrator",
+  "s": 27.451,
+  "e": 27.986
+ },
+ {
+  "w": "Love",
+  "line": 5,
+  "who": "narrator",
+  "s": 28.4,
+  "e": 28.664
+ },
+ {
+  "w": "never",
+  "line": 5,
+  "who": "narrator",
+  "s": 28.71,
+  "e": 29.027
+ },
+ {
+  "w": "keeps",
+  "line": 5,
+  "who": "narrator",
+  "s": 29.083,
+  "e": 29.399
+ },
+ {
+  "w": "a",
+  "line": 5,
+  "who": "narrator",
+  "s": 29.455,
+  "e": 29.561
+ },
+ {
+  "w": "true",
+  "line": 5,
+  "who": "narrator",
+  "s": 29.579,
+  "e": 29.843
+ },
+ {
+  "w": "man",
+  "line": 5,
+  "who": "narrator",
+  "s": 29.889,
+  "e": 30.1
+ },
+ {
+  "w": "from",
+  "line": 5,
+  "who": "narrator",
+  "s": 30.138,
+  "e": 30.401
+ },
+ {
+  "w": "his",
+  "line": 5,
+  "who": "narrator",
+  "s": 30.448,
+  "e": 30.659
+ },
+ {
+  "w": "Personal",
+  "line": 5,
+  "who": "narrator",
+  "s": 30.696,
+  "e": 31.171
+ },
+ {
+  "w": "Legend,",
+  "line": 5,
+  "who": "narrator",
+  "s": 31.255,
+  "e": 31.835
+ },
+ {
+  "w": "the",
+  "line": 5,
+  "who": "narrator",
+  "s": 31.937,
+  "e": 32.148
+ },
+ {
+  "w": "alchemist",
+  "line": 5,
+  "who": "narrator",
+  "s": 32.186,
+  "e": 32.713
+ },
+ {
+  "w": "warns.",
+  "line": 5,
+  "who": "narrator",
+  "s": 32.806,
+  "e": 33.334
+ },
+ {
+  "w": "So",
+  "line": 5,
+  "who": "narrator",
+  "s": 33.427,
+  "e": 33.585
+ },
+ {
+  "w": "Santiago",
+  "line": 5,
+  "who": "narrator",
+  "s": 33.613,
+  "e": 34.088
+ },
+ {
+  "w": "decides:",
+  "line": 5,
+  "who": "narrator",
+  "s": 34.172,
+  "e": 34.594
+ },
+ {
+  "w": "he",
+  "line": 5,
+  "who": "narrator",
+  "s": 34.668,
+  "e": 34.826
+ },
+ {
+  "w": "will",
+  "line": 5,
+  "who": "narrator",
+  "s": 34.854,
+  "e": 35.118
+ },
+ {
+  "w": "go.",
+  "line": 5,
+  "who": "narrator",
+  "s": 35.165,
+  "e": 35.534
+ },
+ {
+  "w": "Before",
+  "line": 6,
+  "who": "narrator",
+  "s": 35.919,
+  "e": 36.253
+ },
+ {
+  "w": "dawn,",
+  "line": 6,
+  "who": "narrator",
+  "s": 36.312,
+  "e": 36.743
+ },
+ {
+  "w": "he",
+  "line": 6,
+  "who": "narrator",
+  "s": 36.818,
+  "e": 36.962
+ },
+ {
+  "w": "says",
+  "line": 6,
+  "who": "narrator",
+  "s": 36.987,
+  "e": 37.226
+ },
+ {
+  "w": "goodbye",
+  "line": 6,
+  "who": "narrator",
+  "s": 37.268,
+  "e": 37.65
+ },
+ {
+  "w": "to",
+  "line": 6,
+  "who": "narrator",
+  "s": 37.718,
+  "e": 37.861
+ },
+ {
+  "w": "Fatima,",
+  "line": 6,
+  "who": "narrator",
+  "s": 37.886,
+  "e": 38.412
+ },
+ {
+  "w": "and",
+  "line": 6,
+  "who": "narrator",
+  "s": 38.505,
+  "e": 38.696
+ },
+ {
+  "w": "promises",
+  "line": 6,
+  "who": "narrator",
+  "s": 38.73,
+  "e": 39.16
+ },
+ {
+  "w": "to",
+  "line": 6,
+  "who": "narrator",
+  "s": 39.236,
+  "e": 39.379
+ },
+ {
+  "w": "return,",
+  "line": 6,
+  "who": "narrator",
+  "s": 39.404,
+  "e": 39.93
+ },
+ {
+  "w": "just",
+  "line": 6,
+  "who": "narrator",
+  "s": 40.023,
+  "e": 40.262
+ },
+ {
+  "w": "as",
+  "line": 6,
+  "who": "narrator",
+  "s": 40.304,
+  "e": 40.447
+ },
+ {
+  "w": "her",
+  "line": 6,
+  "who": "narrator",
+  "s": 40.472,
+  "e": 40.663
+ },
+ {
+  "w": "father",
+  "line": 6,
+  "who": "narrator",
+  "s": 40.697,
+  "e": 41.032
+ },
+ {
+  "w": "always",
+  "line": 6,
+  "who": "narrator",
+  "s": 41.091,
+  "e": 41.425
+ },
+ {
+  "w": "returned",
+  "line": 6,
+  "who": "narrator",
+  "s": 41.484,
+  "e": 41.914
+ },
+ {
+  "w": "to",
+  "line": 6,
+  "who": "narrator",
+  "s": 41.99,
+  "e": 42.133
+ },
+ {
+  "w": "her",
+  "line": 6,
+  "who": "narrator",
+  "s": 42.159,
+  "e": 42.35
+ },
+ {
+  "w": "mother.",
+  "line": 6,
+  "who": "narrator",
+  "s": 42.384,
+  "e": 42.909
+ },
+ {
+  "w": "If",
+  "line": 7,
+  "who": "baba",
+  "s": 43.502,
+  "e": 43.608
+ },
+ {
+  "w": "he",
+  "line": 7,
+  "who": "baba",
+  "s": 43.627,
+  "e": 43.734
+ },
+ {
+  "w": "truly",
+  "line": 7,
+  "who": "baba",
+  "s": 43.752,
+  "e": 43.965
+ },
+ {
+  "w": "loves",
+  "line": 7,
+  "who": "baba",
+  "s": 44.003,
+  "e": 44.216
+ },
+ {
+  "w": "her,",
+  "line": 7,
+  "who": "baba",
+  "s": 44.253,
+  "e": 44.537
+ },
+ {
+  "w": "beta,",
+  "line": 7,
+  "who": "baba",
+  "s": 44.587,
+  "e": 44.907
+ },
+ {
+  "w": "he",
+  "line": 7,
+  "who": "baba",
+  "s": 44.963,
+  "e": 45.069
+ },
+ {
+  "w": "should",
+  "line": 7,
+  "who": "baba",
+  "s": 45.088,
+  "e": 45.337
+ },
+ {
+  "w": "stay!",
+  "line": 7,
+  "who": "baba",
+  "s": 45.38,
+  "e": 45.7
+ },
+ {
+  "w": "No,",
+  "line": 8,
+  "who": "noor",
+  "s": 46.076,
+  "e": 46.336
+ },
+ {
+  "w": "leaving",
+  "line": 8,
+  "who": "noor",
+  "s": 46.382,
+  "e": 46.679
+ },
+ {
+  "w": "and",
+  "line": 8,
+  "who": "noor",
+  "s": 46.731,
+  "e": 46.88
+ },
+ {
+  "w": "coming",
+  "line": 8,
+  "who": "noor",
+  "s": 46.906,
+  "e": 47.166
+ },
+ {
+  "w": "back",
+  "line": 8,
+  "who": "noor",
+  "s": 47.212,
+  "e": 47.398
+ },
+ {
+  "w": "proves",
+  "line": 8,
+  "who": "noor",
+  "s": 47.43,
+  "e": 47.69
+ },
+ {
+  "w": "it",
+  "line": 8,
+  "who": "noor",
+  "s": 47.736,
+  "e": 47.848
+ },
+ {
+  "w": "even",
+  "line": 8,
+  "who": "noor",
+  "s": 47.867,
+  "e": 48.053
+ },
+ {
+  "w": "more!",
+  "line": 8,
+  "who": "noor",
+  "s": 48.086,
+  "e": 48.42
+ },
+ {
+  "w": "Next,",
+  "line": 9,
+  "who": "baba",
+  "s": 48.799,
+  "e": 49.16
+ },
+ {
+  "w": "soldiers",
+  "line": 9,
+  "who": "baba",
+  "s": 49.224,
+  "e": 49.586
+ },
+ {
+  "w": "capture",
+  "line": 9,
+  "who": "baba",
+  "s": 49.649,
+  "e": 49.971
+ },
+ {
+  "w": "them,",
+  "line": 9,
+  "who": "baba",
+  "s": 50.027,
+  "e": 50.389
+ },
+ {
+  "w": "and",
+  "line": 9,
+  "who": "baba",
+  "s": 50.453,
+  "e": 50.613
+ },
+ {
+  "w": "want",
+  "line": 9,
+  "who": "baba",
+  "s": 50.641,
+  "e": 50.842
+ },
+ {
+  "w": "him",
+  "line": 9,
+  "who": "baba",
+  "s": 50.878,
+  "e": 51.038
+ },
+ {
+  "w": "to",
+  "line": 9,
+  "who": "baba",
+  "s": 51.067,
+  "e": 51.187
+ },
+ {
+  "w": "turn",
+  "line": 9,
+  "who": "baba",
+  "s": 51.208,
+  "e": 51.409
+ },
+ {
+  "w": "into",
+  "line": 9,
+  "who": "baba",
+  "s": 51.445,
+  "e": 51.645
+ },
+ {
+  "w": "the",
+  "line": 9,
+  "who": "baba",
+  "s": 51.681,
+  "e": 51.841
+ },
+ {
+  "w": "wind?!",
+  "line": 9,
+  "who": "baba",
+  "s": 51.87,
+  "e": 52.231
+ },
+ {
+  "w": "Now",
+  "line": 10,
+  "who": "noor",
+  "s": 52.615,
+  "e": 52.748
+ },
+ {
+  "w": "THAT,",
+  "line": 10,
+  "who": "noor",
+  "s": 52.771,
+  "e": 53.07
+ },
+ {
+  "w": "I",
+  "line": 10,
+  "who": "noor",
+  "s": 53.123,
+  "e": 53.19
+ },
+ {
+  "w": "have",
+  "line": 10,
+  "who": "noor",
+  "s": 53.201,
+  "e": 53.368
+ },
+ {
+  "w": "to",
+  "line": 10,
+  "who": "noor",
+  "s": 53.397,
+  "e": 53.497
+ },
+ {
+  "w": "see!",
+  "line": 10,
+  "who": "noor",
+  "s": 53.514,
+  "e": 53.78
+ }
+]

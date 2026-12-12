@@ -286,6 +286,41 @@ export const Fatima: React.FC<{ x?: number; y?: number; s?: number; face?: 1 | -
   </g>
 );
 
+/** The Alchemist — masked rider, falcon on his shoulder, recurring from Part 6 through the rest of the book.
+ * Built to Santiago's own coordinate scale (feet at y=0, ~490 tall). Face stays covered (turban + veil, only
+ * the eyes show) — that's his actual look in the book, not a placeholder; he's never shown unmasked. */
+export const Alchemist: React.FC<{ x?: number; y?: number; s?: number; face?: 1 | -1; falcon?: boolean }> = ({
+  x = 0, y = 0, s = 1, face = 1, falcon = true,
+}) => (
+  <g transform={`translate(${x} ${y}) scale(${face * s} ${s})`}>
+    <ellipse cy="10" rx="86" ry="15" fill="#000" opacity="0.18" />
+    {/* dark robes */}
+    <path d="M-80 -320 Q0 -340 80 -320 L96 0 Q0 16 -96 0 Z" fill="#1A1620" stroke="#000" strokeWidth="6" />
+    <path d="M-40 -310 L-50 0 M40 -310 L50 0" stroke="#2E2A3A" strokeWidth="6" fill="none" />
+    {/* arms */}
+    <rect x="-108" y="-300" width="32" height="130" rx="15" fill="#1A1620" stroke="#000" strokeWidth="5" />
+    <rect x="76" y="-300" width="32" height="130" rx="15" fill="#1A1620" stroke="#000" strokeWidth="5" />
+    <circle cx="-92" cy="-172" r="18" fill="#8A6A52" stroke="#000" strokeWidth="4" />
+    <circle cx="92" cy="-172" r="18" fill="#8A6A52" stroke="#000" strokeWidth="4" />
+    {/* head: turban + face veil, only eyes visible */}
+    <circle cy="-390" r="68" fill="#2A2430" stroke="#000" strokeWidth="5" />
+    <path d="M-72 -420 Q0 -465 72 -420 Q70 -390 40 -382 Q0 -392 -40 -382 Q-70 -390 -72 -420 Z" fill="#14121C" stroke="#000" strokeWidth="5" />
+    <path d="M-50 -360 Q0 -348 50 -360 L54 -330 Q0 -318 -54 -330 Z" fill="#14121C" stroke="#000" strokeWidth="5" />
+    <ellipse cx="-22" cy="-392" rx="8" ry="10" fill="#E8DCC4" />
+    <ellipse cx="22" cy="-392" rx="8" ry="10" fill="#E8DCC4" />
+    <circle cx="-22" cy="-392" r="4" fill="#000" />
+    <circle cx="22" cy="-392" r="4" fill="#000" />
+    {/* falcon on his left shoulder */}
+    {falcon && (
+      <g transform="translate(-78 -310)">
+        <path d="M-18 10 Q-22 -24 0 -30 Q22 -24 18 10 Q0 20 -18 10 Z" fill="#6B4A2E" stroke="#000" strokeWidth="4" />
+        <path d="M0 -30 Q-14 -40 -28 -36 Q-14 -32 -4 -22 Z" fill="#4A3220" />
+        <circle cx="10" cy="-22" r="3" fill="#FFC93C" />
+      </g>
+    )}
+  </g>
+);
+
 export const Pyramids: React.FC = () => (
   <g>
     <path d="M-330 0 L-130 -300 L70 0 Z" fill="#F2B866" />
@@ -363,7 +398,8 @@ export const CharacterSheet: React.FC<{ t: number }> = ({ t }) => (
   <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
     <rect width="1080" height="1920" fill="#FFF6E6" />
     <text x="540" y="110" textAnchor="middle" fontFamily="Fredoka" fontWeight={700} fontSize="56" fill="#2A1A12">The Alchemist · characters</text>
-    <g transform="translate(540 300) scale(0.3)"><Englishman /></g><Label x={540} y={330} text="The Englishman" />
+    <g transform="translate(470 950) scale(0.4)"><Englishman /></g><Label x={470} y={990} text="The Englishman" />
+    <g transform="translate(790 950) scale(0.4)"><Alchemist /></g><Label x={790} y={990} text="The Alchemist" />
     <g transform="translate(270 640)"><Santiago /></g><Label x={270} y={700} text="Santiago" />
     <g transform="translate(270 1240) scale(0.9)"><Santiago walk={0.25} face={-1} /></g><Label x={270} y={1300} text="Santiago · walk" />
     <g transform="translate(800 640)"><OldKing t={t} /></g><Label x={800} y={700} text="The Old King" />

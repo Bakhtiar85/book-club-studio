@@ -1,0 +1,161 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 6: Farewell to Fatima",
+ "question": "Does leaving prove love, or does staying?",
+ "vote": {
+  "noor": "leaving proves it",
+  "baba": "staying proves it"
+ },
+ "next": "Next: Part 7 · Trial by the Tribe",
+ "source": {
+  "book": "the-alchemist",
+  "pages": "89-95",
+  "ends_at": "Before dawn, Santiago says goodbye to Fatima and promises to return, just as her father always returned to her mother"
+ },
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "speakers": {
+  "baba": {
+   "voice": "am_fenrir",
+   "speed": 0.95
+  },
+  "noor": {
+   "voice": "af_heart",
+   "speed": 0.94,
+   "pitch": 1.13
+  },
+  "narrator": {
+   "voice": "bm_fable",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "baba",
+   "text": "Would you risk a venomous cobra bite in the Sahara, with your bare hand?",
+   "gap": 0.25,
+   "fx": [
+    {
+     "on": "risk",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "It's how he proves himself, Baba. Look!",
+   "gap": 0.7
+  },
+  {
+   "who": "narrator",
+   "scene": "alchemist_tent",
+   "ambience": "night",
+   "text": "That night, the masked alchemist finally welcomes Santiago into his tent, for food and wine by the fire."
+  },
+  {
+   "who": "narrator",
+   "scene": "snake_omen",
+   "ambience": "desert",
+   "text": "Together they search the dunes, and the alchemist grabs a venomous cobra with his bare hand. Life in the desert.",
+   "sfx": [
+    {
+     "on": "grabs",
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "guide_offer",
+   "ambience": "desert",
+   "text": "The alchemist offers to guide him across the desert, but Santiago wants to stay at the oasis, with Fatima.",
+   "sfx": [
+    {
+     "on": "Fatima",
+     "sound": "chime"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "alchemist_warning",
+   "ambience": "desert",
+   "text": "Love never keeps a true man from his Personal Legend, the alchemist warns. So Santiago decides: he will go.",
+   "sfx": [
+    {
+     "on": "Legend",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "farewell_fatima",
+   "ambience": "night",
+   "text": "Before dawn, he says goodbye to Fatima, and promises to return, just as her father always returned to her mother.",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "on": "promises",
+     "sound": "chime"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "If he truly loves her, beta, he should stay!",
+   "fx": [
+    {
+     "on": "stay",
+     "punch": true,
+     "shake": true,
+     "react": "!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "No, leaving and coming back proves it even more!",
+   "fx": [
+    {
+     "on": "proves",
+     "punch": true,
+     "react": "heart",
+     "happy": 1.2,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "Next, soldiers capture them, and want him to turn into the wind?!",
+   "fx": [
+    {
+     "on": "wind",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "Now THAT, I have to see!",
+   "fx": [
+    {
+     "on": "THAT",
+     "react": "stars",
+     "react_dur": 2.0,
+     "happy": 1.5,
+     "sound": "shimmer"
+    }
+   ]
+  }
+ ]
+}
