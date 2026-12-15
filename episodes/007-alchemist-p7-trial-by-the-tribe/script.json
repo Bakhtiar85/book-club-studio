@@ -1,0 +1,161 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 7: Trial by the Tribe",
+ "question": "Can you really become the wind?",
+ "vote": {
+  "noor": "yes, if you believe",
+  "baba": "impossible"
+ },
+ "next": "Next: Part 8 · The Treasure",
+ "source": {
+  "book": "the-alchemist",
+  "pages": "96-116",
+  "ends_at": "Santiago turns himself into the wind, a sandstorm so fierce it astonishes the whole camp -- even the alchemist and the chief are smiling"
+ },
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "speakers": {
+  "baba": {
+   "voice": "am_fenrir",
+   "speed": 0.95
+  },
+  "noor": {
+   "voice": "af_heart",
+   "speed": 0.94,
+   "pitch": 1.13
+  },
+  "narrator": {
+   "voice": "bm_fable",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "baba",
+   "text": "Would you risk your life in the Sahara, to turn yourself into the wind?",
+   "gap": 0.25,
+   "fx": [
+    {
+     "on": "risk",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "He has no choice now, Baba. Look!",
+   "gap": 0.7
+  },
+  {
+   "who": "narrator",
+   "scene": "journey",
+   "ambience": "desert",
+   "text": "Deeper into the desert, the alchemist teaches Santiago one last lesson: to listen to his own heart."
+  },
+  {
+   "who": "narrator",
+   "scene": "captured",
+   "ambience": "desert",
+   "text": "Suddenly, armed tribesmen surround them, certain the two travelers are enemy spies.",
+   "sfx": [
+    {
+     "on": "surround",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "wind_challenge",
+   "ambience": "indoor",
+   "text": "To save them, the alchemist makes a wild claim: Santiago can turn himself into the wind. The chief gives him three days, or death.",
+   "sfx": [
+    {
+     "on": "wind",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "fear",
+   "ambience": "night",
+   "text": "Santiago is terrified. He has no idea how. Your life depends on it, the alchemist tells him.",
+   "sfx": [
+    {
+     "on": "terrified",
+     "sound": "gasp"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "becomes_wind",
+   "ambience": "desert",
+   "text": "On the third day, Santiago speaks to the desert, the wind, and the sun. And slowly, impossibly, he becomes the wind.",
+   "gap": 0.5,
+   "sfx": [
+    {
+     "on": "becomes",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "A person, turning into actual wind? Impossible, beta.",
+   "fx": [
+    {
+     "on": "Impossible",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "He believed it completely. Maybe that's the secret!",
+   "fx": [
+    {
+     "on": "believed",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.2,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "Next, turning lead into real gold? Now I need proof.",
+   "fx": [
+    {
+     "on": "gold",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "After today, I believe anything!",
+   "fx": [
+    {
+     "on": "anything",
+     "react": "heart",
+     "react_dur": 2.2,
+     "happy": 2.0,
+     "sound": "shimmer"
+    }
+   ]
+  }
+ ]
+}

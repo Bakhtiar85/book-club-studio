@@ -13,7 +13,8 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 - ~~After 003: Baba is already bracing for "a guide across the sand" for Part 4 — a fresh stranger to be wary of.~~ **Addressed in 004** — subverted instead of paid off: Noor says "This stranger's different, Baba," and the Englishman turns out harmless/sympathetic, not a scam.
 - ~~After 004: Baba doesn't trust the word "magic" and is bracing for "a magic oasis" in Part 5.~~ **Carried forward, not resolved** — Part 5 ends on the alchemist's masked reveal before any actual magic happens; Baba restates the same suspicion as Part 6's teaser instead ("More magic, I bet.").
 - ~~After 005: Baba's "magic" suspicion is still unpaid — the real test is Part 6, when the alchemist's abilities (turning into the wind) are actually shown.~~ **Still pending** — Part 6 turned out to be the Fatima-farewell half of what was originally planned as one episode (see the book-plan split below); the wind transformation moved to the new Part 7. Baba's teaser in 006 restates it directly: "soldiers capture them, and want him to turn into the wind?!"
-- After 006: Baba's "magic"/"wind" skepticism is primed for Part 7 — that's now definitely where it gets tested, one way or the other.
+- ~~After 006: Baba's "magic"/"wind" skepticism is primed for Part 7 — that's now definitely where it gets tested, one way or the other.~~ **Paid off in 007** — Santiago actually becomes the wind on screen, astonishing the camp.
+- After 007: Baba pivots straight from "wind" to demanding "proof" on turning lead into gold — pay this off in Part 8 with the monastery gold demonstration.
 
 ## Scoreboard (from comments; update with /results)
 | Episode | Question | Team Noor | Team Baba | Winner |
@@ -24,6 +25,7 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 | 004 | Learn from books or from life? | – | – | – |
 | 005 | Follow your heart or stay where you're loved? | – | – | – |
 | 006 | Does leaving prove love, or does staying? | – | – | – |
+| 007 | Can you really become the wind? | – | – | – |
 
 ## Production notes (retention / packaging learnings)
 - **Ep.003 retention (checked 2026-12-03, ~1.5 days after publish):** 192 views, 187 of them from the Shorts feed (distribution is healthy — the algorithm gave it a fair shot). But only 15.6% "stayed to watch" / 84.4% swiped away, and average watch time was ~3.75s on a 55s video (~7%). That combination means the leak is in the cold open, not the title/thumbnail.
@@ -34,6 +36,7 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 - **Ep.005 note:** hook-timing fix continued (cued to "leave", word 3 of 14, scored 56 WORKABLE). Still waiting on a real Ep.004 sample size before treating the fix as confirmed — check both episodes next time.
 - **Ep.005 retention (checked 2026-12-12, ~4 days after publish) — the fix did NOT replicate:** only 19 views, and **stayed-to-watch 9.5%** / swiped 90.5% — worse than Ep.003's unfixed 14.9–15.6%, despite Ep.005 having the exact same hook-timing fix as Ep.004 (cued to "leave," word 3, ~0.8s in — **verified correct both in the raw word-timing data and visually in the actual rendered frame**, so this isn't an execution bug). This is the real finding: **the timing fix produces identical technical results (early punch, confirmed) but wildly different outcomes (65.2% vs 9.5%) across Ep.004 and Ep.005.** That means hook-cue-timing is not the dominant lever it looked like after one good data point — Ep.004's 65.2% was most likely small-sample noise (n=23), exactly the risk flagged at the time, not a confirmed fix. **Don't keep crediting this fix in future notes without new evidence.** What might actually be driving the swings (hook content/phrasing, algorithm test-batch luck, posting day/time) is still unknown — needs more episodes and larger samples before forming a new hypothesis. Keep applying early-cue timing anyway since it's free and directionally correct in theory, just stop treating it as solved.
 - **Ep.006 note:** hook cued to "risk" (word 3 of 14, ~0.8s in), same timing discipline as before, scored 55 WORKABLE — but per the above, not expecting this alone to move retention. No new theory yet; still collecting data.
+- **Ep.007 note:** hook cued to "risk" (word 3 of 14, ~0.8s in), same timing discipline, scored 56 WORKABLE. Still no new theory on the real driver of the swings — keep checking retention on this one and the next before forming one.
 
 ## Facts established on screen (keep consistent)
 - Santiago: curly black hair, cream tunic, brown vest, satchel, shepherd's staff.
@@ -43,3 +46,4 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 - The Englishman (004–, recurring): khaki explorer's coat, pith helmet, satchel of alchemy books. Lives in `world.tsx` (not one-episode) since he recurs through Part 5 too.
 - Fatima (005, one-episode only): purple dress, cream veil (face uncovered), water vessel — never recurring on screen.
 - The Alchemist (006–, recurring): masked rider, dark robes, turban + face veil (only eyes show — his actual look, never unmasked in the book), falcon on his left shoulder. Formalized in `world.tsx` in 006 (shown on the CharacterSheet, approved) since he recurs through Parts 7-8.
+- The Tribesman (007, background only): blue-veiled silhouette, no face shown, built locally in 007's `scenes.tsx` (unnamed crowd/background pattern, same as Crowd/Camel) — never recurring as an individual.

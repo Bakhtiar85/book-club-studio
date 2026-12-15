@@ -2,11 +2,11 @@
  "book": "the-alchemist",
  "has_pdf": true,
  "pages": 136,
- "last_episode": "006-alchemist-p6-farewell-to-fatima",
- "covered_to_page": 95,
- "next_start_page": 96,
- "last_event": "Welcomed into the alchemist's tent; the alchemist grabs a venomous cobra bare-handed; offers to guide him across the desert; Santiago decides to go and says goodbye to Fatima before dawn",
- "next_hint": "The desert journey, learning to listen to his heart, capture by tribesmen, and the three-day trial to turn himself into the wind",
+ "last_episode": "007-alchemist-p7-trial-by-the-tribe",
+ "covered_to_page": 116,
+ "next_start_page": 117,
+ "last_event": "Alchemist teaches Santiago to listen to his heart; armed tribesmen capture them as spies; the alchemist claims Santiago can turn into the wind, chief gives three days or death; on the third day Santiago becomes the wind, astonishing the camp",
+ "next_hint": "Monastery gold demonstration, the alchemist and Santiago part ways, Santiago's final journey to the pyramids",
  "history": [
   {
    "episode": "001-alchemist-p1-the-dream",
@@ -43,6 +43,12 @@
    "pages": "89-95",
    "event": "Welcomed into the alchemist's tent; the alchemist grabs a venomous cobra bare-handed; offers to guide him across the desert; Santiago decides to go and says goodbye to Fatima before dawn",
    "date": "2026-12-12"
+  },
+  {
+   "episode": "007-alchemist-p7-trial-by-the-tribe",
+   "pages": "96-116",
+   "event": "Alchemist teaches Santiago to listen to his heart; armed tribesmen capture them as spies; the alchemist claims Santiago can turn into the wind, chief gives three days or death; on the third day Santiago becomes the wind, astonishing the camp",
+   "date": "2026-12-15"
   }
  ]
 }

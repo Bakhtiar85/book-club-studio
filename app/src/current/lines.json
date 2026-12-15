@@ -1,26 +1,26 @@
 {
  "book": "The Alchemist",
  "author": "Paulo Coelho",
- "part": "Part 6: Farewell to Fatima",
- "question": "Does leaving prove love, or does staying?",
+ "part": "Part 7: Trial by the Tribe",
+ "question": "Can you really become the wind?",
  "vote": {
-  "noor": "leaving proves it",
-  "baba": "staying proves it"
+  "noor": "yes, if you believe",
+  "baba": "impossible"
  },
- "next": "Next: Part 7 · Trial by the Tribe",
+ "next": "Next: Part 8 · The Treasure",
  "book_open": {
   "line": 1,
   "word": "Look"
  },
- "id": "006-alchemist-p6-farewell-to-fatima",
- "duration": 54.447,
+ "id": "007-alchemist-p7-trial-by-the-tribe",
+ "duration": 54.487,
  "lines": [
   {
    "i": 0,
    "who": "baba",
-   "text": "Would you risk a venomous cobra bite in the Sahara, with your bare hand?",
+   "text": "Would you risk your life in the Sahara, to turn yourself into the wind?",
    "start": 0.25,
-   "end": 4.396,
+   "end": 4.166,
    "fx": [
     {
      "on": "risk",
@@ -33,105 +33,105 @@
   {
    "i": 1,
    "who": "noor",
-   "text": "It's how he proves himself, Baba. Look!",
-   "start": 4.646,
-   "end": 6.745
+   "text": "He has no choice now, Baba. Look!",
+   "start": 4.416,
+   "end": 6.38
   },
   {
    "i": 2,
    "who": "narrator",
-   "scene": "alchemist_tent",
-   "text": "That night, the masked alchemist finally welcomes Santiago into his tent, for food and wine by the fire.",
-   "start": 7.445,
-   "end": 14.094,
-   "ambience": "night"
+   "scene": "journey",
+   "text": "Deeper into the desert, the alchemist teaches Santiago one last lesson: to listen to his own heart.",
+   "start": 7.08,
+   "end": 13.355,
+   "ambience": "desert"
   },
   {
    "i": 3,
    "who": "narrator",
-   "scene": "snake_omen",
-   "text": "Together they search the dunes, and the alchemist grabs a venomous cobra with his bare hand. Life in the desert.",
-   "start": 14.414,
-   "end": 21.128,
+   "scene": "captured",
+   "text": "Suddenly, armed tribesmen surround them, certain the two travelers are enemy spies.",
+   "start": 13.675,
+   "end": 18.978,
    "ambience": "desert",
    "sfx": [
     {
-     "on": "grabs",
-     "sound": "gasp"
+     "on": "surround",
+     "sound": "dundun"
     }
    ]
   },
   {
    "i": 4,
    "who": "narrator",
-   "scene": "guide_offer",
-   "text": "The alchemist offers to guide him across the desert, but Santiago wants to stay at the oasis, with Fatima.",
-   "start": 21.448,
-   "end": 28.08,
-   "ambience": "desert",
+   "scene": "wind_challenge",
+   "text": "To save them, the alchemist makes a wild claim: Santiago can turn himself into the wind. The chief gives him three days, or death.",
+   "start": 19.298,
+   "end": 27.337,
+   "ambience": "indoor",
    "sfx": [
     {
-     "on": "Fatima",
-     "sound": "chime"
+     "on": "wind",
+     "sound": "whoosh"
     }
    ]
   },
   {
    "i": 5,
    "who": "narrator",
-   "scene": "alchemist_warning",
-   "text": "Love never keeps a true man from his Personal Legend, the alchemist warns. So Santiago decides: he will go.",
-   "start": 28.4,
-   "end": 35.599,
-   "ambience": "desert",
+   "scene": "fear",
+   "text": "Santiago is terrified. He has no idea how. Your life depends on it, the alchemist tells him.",
+   "start": 27.657,
+   "end": 33.865,
+   "ambience": "night",
    "sfx": [
     {
-     "on": "Legend",
-     "sound": "shimmer"
+     "on": "terrified",
+     "sound": "gasp"
     }
    ]
   },
   {
    "i": 6,
    "who": "narrator",
-   "scene": "farewell_fatima",
-   "text": "Before dawn, he says goodbye to Fatima, and promises to return, just as her father always returned to her mother.",
-   "start": 35.919,
-   "end": 43.002,
-   "ambience": "night",
+   "scene": "becomes_wind",
+   "text": "On the third day, Santiago speaks to the desert, the wind, and the sun. And slowly, impossibly, he becomes the wind.",
+   "start": 34.185,
+   "end": 41.356,
+   "ambience": "desert",
    "sfx": [
     {
-     "on": "promises",
-     "sound": "chime"
+     "on": "becomes",
+     "sound": "shimmer"
     }
    ]
   },
   {
    "i": 7,
    "who": "baba",
-   "text": "If he truly loves her, beta, he should stay!",
-   "start": 43.502,
-   "end": 45.756,
+   "text": "A person, turning into actual wind? Impossible, beta.",
+   "start": 41.856,
+   "end": 45.299,
    "fx": [
     {
-     "on": "stay",
+     "on": "Impossible",
      "punch": true,
      "shake": true,
-     "react": "!"
+     "react": "?!"
     }
    ]
   },
   {
    "i": 8,
    "who": "noor",
-   "text": "No, leaving and coming back proves it even more!",
-   "start": 46.076,
-   "end": 48.479,
+   "text": "He believed it completely. Maybe that's the secret!",
+   "start": 45.619,
+   "end": 48.202,
    "fx": [
     {
-     "on": "proves",
+     "on": "believed",
      "punch": true,
-     "react": "heart",
+     "react": "stars",
      "happy": 1.2,
      "sound": "shimmer"
     }
@@ -140,12 +140,12 @@
   {
    "i": 9,
    "who": "baba",
-   "text": "Next, soldiers capture them, and want him to turn into the wind?!",
-   "start": 48.799,
-   "end": 52.295,
+   "text": "Next, turning lead into real gold? Now I need proof.",
+   "start": 48.522,
+   "end": 51.829,
    "fx": [
     {
-     "on": "wind",
+     "on": "gold",
      "punch": true,
      "react": "sweat",
      "react_dur": 1.6,
@@ -156,15 +156,15 @@
   {
    "i": 10,
    "who": "noor",
-   "text": "Now THAT, I have to see!",
-   "start": 52.615,
-   "end": 53.827,
+   "text": "After today, I believe anything!",
+   "start": 52.149,
+   "end": 53.867,
    "fx": [
     {
-     "on": "THAT",
-     "react": "stars",
-     "react_dur": 2.0,
-     "happy": 1.5,
+     "on": "anything",
+     "react": "heart",
+     "react_dur": 2.2,
+     "happy": 2.0,
      "sound": "shimmer"
     }
    ]
