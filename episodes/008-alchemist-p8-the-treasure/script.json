@@ -1,0 +1,161 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Part 8: The Treasure",
+ "question": "Was the journey the real treasure?",
+ "vote": {
+  "noor": "everything he learned",
+  "baba": "the gold, obviously"
+ },
+ "next": "Next: The Finale",
+ "source": {
+  "book": "the-alchemist",
+  "pages": "117-125",
+  "ends_at": "Santiago digs up the treasure under the sycamore in the ruined church, and the wind brings him Fatima's kiss -- the book ends"
+ },
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "speakers": {
+  "baba": {
+   "voice": "am_fenrir",
+   "speed": 0.95
+  },
+  "noor": {
+   "voice": "af_heart",
+   "speed": 0.94,
+   "pitch": 1.13
+  },
+  "narrator": {
+   "voice": "bm_fable",
+   "speed": 0.95
+  }
+ },
+ "lines": [
+  {
+   "who": "baba",
+   "text": "Would you risk dying twice over, after a year's journey across the Sahara?",
+   "gap": 0.25,
+   "fx": [
+    {
+     "on": "risk",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "He already did, Baba. Look!",
+   "gap": 0.6
+  },
+  {
+   "who": "narrator",
+   "scene": "monastery_gold",
+   "ambience": "indoor",
+   "text": "At a desert monastery, the alchemist melts lead over the fire, and it turns to solid gold, exactly as he promised.",
+   "sfx": [
+    {
+     "on": "gold",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "farewell",
+   "ambience": "desert",
+   "text": "They divide the gold: the alchemist returns to the desert, Santiago rides toward the pyramids."
+  },
+  {
+   "who": "narrator",
+   "scene": "pyramids_dig",
+   "ambience": "night",
+   "text": "Under a full moon he finally sees the pyramids, and digs where his heart told him to.",
+   "sfx": [
+    {
+     "on": "digs",
+     "sound": "thud"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "attacked",
+   "ambience": "night",
+   "text": "Refugees beat him for gold he doesn't have, but their leader laughs about his buried treasure: a ruined church in Spain, under a sycamore tree.",
+   "sfx": [
+    {
+     "on": "beat",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "scene": "treasure",
+   "ambience": "desert",
+   "gap": 0.4,
+   "text": "Santiago travels home, digs beneath that very sycamore, and finds a chest of gold and jewels waiting, just as the old king promised.",
+   "sfx": [
+    {
+     "on": "finds",
+     "sound": "coins"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "A treasure exactly where an old dream said it'd be? Fine, I'm convinced.",
+   "fx": [
+    {
+     "on": "convinced",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "The treasure wasn't the gold, Baba. It was who he became along the way!",
+   "fx": [
+    {
+     "on": "became",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.3,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "who": "baba",
+   "text": "I'd rather keep my gold in a bank, beta.",
+   "fx": [
+    {
+     "on": "bank",
+     "punch": true,
+     "react": "sweat",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "who": "noor",
+   "text": "I want a dream too!",
+   "fx": [
+    {
+     "on": "dream",
+     "react": "heart",
+     "react_dur": 2.2,
+     "happy": 2.0,
+     "sound": "shimmer"
+    }
+   ]
+  }
+ ]
+}
