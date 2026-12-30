@@ -1,0 +1,369 @@
+From 6522d051b40a2018152e964f34f2f3d3b54655f4 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 30 Dec 2026 13:38:47 +0000
+Subject: [PATCH] Shorter, faster episodes: rules from the YouTube report
+
+Target 30-45 s, a hook finished by 2.5 s, story on screen by 4 s, parts
+that stand alone, a spoken question at the end and evening uploads.
+Add tools/pace.py, which voice.py runs to check the timing targets.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01KWpPZwDhKrsssSvote6qVy
+---
+ .claude/commands/ep-upload-pre-req.md |  6 ++--
+ .claude/commands/finale.md            |  4 +--
+ .claude/commands/new-book.md          |  2 +-
+ .claude/commands/next-episode.md      | 11 +++----
+ .claude/commands/upload-pack.md       |  6 ++--
+ CLAUDE.md                             |  9 +++---
+ series/audience.md                    | 24 ++++++++++++++++
+ series/bible.md                       | 17 +++++------
+ series/voice.md                       | 14 ++++-----
+ tools/pace.py                         | 41 +++++++++++++++++++++++++++
+ tools/voice.py                        |  4 +--
+ 11 files changed, 103 insertions(+), 35 deletions(-)
+ create mode 100644 series/audience.md
+ create mode 100644 tools/pace.py
+
+diff --git a/.claude/commands/ep-upload-pre-req.md b/.claude/commands/ep-upload-pre-req.md
+index 5542b3e..46f0cfa 100644
+--- a/.claude/commands/ep-upload-pre-req.md
++++ b/.claude/commands/ep-upload-pre-req.md
+@@ -8,8 +8,8 @@ Upload pack for: $ARGUMENTS
+ 2. Check: out\<id>.mp4 exists and is the FINAL render (not draft), ≤ 60 s, 1080×1920; cover.jpg exists. If anything is missing, say what to run.
+ 3. Print, in YouTube Studio's order, each value in its own copyable code block:
+    DETAILS
+-   - Title (≤ 100 chars; use publish.md's title)
+-   - Description (publish.md description + hashtags on the last line)
++   - Title (≤ 100 chars; use publish.md's title, no hashtags)
++   - Description (publish.md description + 3 hashtags on the last line)
+    - Thumbnail: "Select from video" → which moment (timestamp + what's on screen, from cover.jpg), and the path of cover.jpg in case custom upload is offered
+    - Playlist: "<Book> — Book Club with Noor & Baba" (tell me to create it if it doesn't exist yet)
+    - Audience: No, it's not made for kids
+@@ -17,7 +17,7 @@ Upload pack for: $ARGUMENTS
+    - Show more → Paid promotion: No · Altered content: No (clearly animated) · Tags (from publish.md) · Language: English · Category: Entertainment · Comments: On
+    VIDEO ELEMENTS: nothing (Shorts can't use end screens/cards)
+    CHECKS: just wait for "No issues found"
+-   VISIBILITY: Public now, or Schedule — suggest the next Mon/Thu slot from the release calendar that's not taken by another episode
++   VISIBILITY: Public now, or Schedule — suggest the next Mon/Thu slot from the release calendar that's not taken by another episode, between 8:30 PM and 12:00 AM PKT
+    AFTER PUBLISHING
+    - Pinned comment (from publish.md) — post it and pin it
+    - Then run: /published <id> <shorts url>
+diff --git a/.claude/commands/finale.md b/.claude/commands/finale.md
+index 333a6e4..a5dab20 100644
+--- a/.claude/commands/finale.md
++++ b/.claude/commands/finale.md
+@@ -8,10 +8,10 @@ Make the Finale for the current book. $ARGUMENTS
+ 3. Create the episode with `python tools/new_episode.py <book-short>-finale --book <book>`. Same structure as always:
+    - **hook:** Baba, e.g. "Seven parts… was it worth it?"
+    - Noor's "…Look!"
+-   - **narrator recap:** 4–5 lines covering the WHOLE journey. Build simple recap scenes in this episode's own `scenes.tsx` from the book's `world.tsx` characters and places. **Don't import other episodes' scene components:** their word cues (`at(word, line)`) point at their own scripts and will throw here.
++   - **narrator recap:** 4–5 lines covering the WHOLE journey (≤ 5 s each; total 30–45 s, never over 60 s). Build simple recap scenes in this episode's own `scenes.tsx` from the book's `world.tsx` characters and places. **Don't import other episodes' scene components:** their word cues (`at(word, line)`) point at their own scripts and will throw here.
+    - **back in the library:** the final verdict from each of them
+    - the season result, e.g. Noor: "The comments say Team Noor won 4 to 3!"
+-   - a teaser: "Next month… you choose!"
++   - the last line asks viewers to choose: "Which book next? Tell us!"
+    Set `question` to "Next book?" and `vote` to two of the options (put a third in the pinned comment).
+ 4. Same approval stop, build, quality check and render as `/next-episode`. Then update all memory files, mark the Finale 🎬 in the plan, and mark the book **complete** in `series/continuity.md`.
+ 5. Reply with the mp4, the publish pack (description lists the next-book options) and: "After uploading: `/published`, then at month end `/compile-book <book>`."
+diff --git a/.claude/commands/new-book.md b/.claude/commands/new-book.md
+index cd76b8f..66e76d4 100644
+--- a/.claude/commands/new-book.md
++++ b/.claude/commands/new-book.md
+@@ -8,7 +8,7 @@ Plan the book: $ARGUMENTS
+    - Only plan books suitable for that audience. If the book has sexual content or 18+ material in the parts we'd actually cover, **skip those specific passages/parts** and say so plainly in the plan (e.g. "Part 5 skips pages X–Y, [reason], jumps to Z").
+    - If the book carries heavy themes overall (war, abuse, and similar), mark it **"⚠️ needs care"** at the top of `series/books/<slug>.md` and **stop and ask the user first** before planning further — don't draw a world or design a cast until they say go.
+ 1. If the user gave a PDF path (or `library/<slug>/source.pdf` exists), run `python tools/book.py ingest <slug> <pdf>` and plan from the actual text, with page ranges per part. Otherwise research the plot with web search, using reliable summaries; don't rely on memory for details. Then create `library/<slug>/bookmark.json` at page 1 by running `python tools/book.py where <slug>` once (it creates it) and setting `next_hint` to Part 1's opening event.
+-2. Create `series/books/<slug>.md` in the same format as `the-alchemist.md` (add a Pages column when there's a PDF): 5–8 parts, each a self-contained chunk with a clear event and a genuinely arguable debate question (Noor vs Baba). Mark Part 1 📝.
++2. Create `series/books/<slug>.md` in the same format as `the-alchemist.md` (add a Pages column when there's a PDF): 5–8 parts, each a self-contained chunk with a clear event and a genuinely arguable debate question (Noor vs Baba). Size each part for a 30–45 s Short built around one emotional beat, and make it make sense to someone who has seen no other part (`series/audience.md`). Mark Part 1 📝.
+ 3. **Design the book's world, following `series/design.md`:**
+    - add a "World style" section to the plan (palette, places, sill prop) and a "Cast" table (every recurring character's look and colours)
+    - create `app/src/books/<slug>/world.tsx` (model it on `books/the-alchemist/world.tsx`). It must export the cast and places as components, plus `BookProp` (the window-sill prop) and `CharacterSheet` (every cast member, labelled)
+diff --git a/.claude/commands/next-episode.md b/.claude/commands/next-episode.md
+index 0b3868e..66780d2 100644
+--- a/.claude/commands/next-episode.md
++++ b/.claude/commands/next-episode.md
+@@ -8,15 +8,16 @@ Make the next episode of the series. $ARGUMENTS
+ 2. **Find where we left off:** run `python tools/book.py where <book>`. The new episode starts exactly at `next_start_page` / `next_hint`. If the book has a PDF, read from there with `python tools/book.py pages <book> <a>-<b>` until you reach a natural stopping point (aim for the 📝 part in the plan, but the text decides). If the next 📝 part is the **Finale**, follow `/finale` instead. If the book is complete, say so and suggest `/compile-book <book>`, then `/new-book`.
+ 3. **Create the folder:** `python tools/new_episode.py <book-short>-p<N>-<title-slug> --book <book-slug>`
+ 4. **Write `script.json`** per the bible:
+-   - a hook line from Baba
++   - a hook line from Baba (about 7 words, finished by 2.5 s)
+    - Noor's "…Look!"
+-   - 4–6 narrator lines, one scene each
+-   - 2–4 debate lines
+-   - a teaser and a vote question
++   - 3–5 narrator lines, one scene each (≤ 14 words); the first one works for a viewer who has seen no other part
++   - 2 debate lines
++   - a one-line teaser, then a last line that asks viewers the vote question
++   Aim for 30–45 s in total (`series/audience.md`). If the chunk doesn't fit, end it earlier and move the bookmark there, rather than rushing.
+    Pay off last episode's promise, use one running joke, and check every story fact against the book: the PDF pages if we have them, otherwise web search. Fill in `"source"` (book, pages, ends_at). Write everything in your own words (see Originality in CLAUDE.md). Add fx, ambience and sfx cues.
+ 5. **Score the hook:** run `python3 .claude/skills/yt-script/hookscore.py --hook "<Baba's hook line>"`. If it bands WEAK (or WORKABLE but barely), write one stronger alternative using the weakest-property fix it suggests, score that too, and bring both to the approval stop.
+ 6. **⏸ The one approval stop:** show the user the script as a short table (who | line | scene/effect) plus the vote question, and the hook score(s) from step 5. Ask "Build it?" and wait. Apply any edits they ask for.
+-7. Run `python tools/voice.py <ep>`. It first runs the originality check; if it flags lines, rewrite them in your own words and re-run. If total > 60 s, trim lines and re-run.
++7. Run `python tools/voice.py <ep>`. It first runs the originality check; if it flags lines, rewrite them in your own words and re-run. It ends with a pacing check (`tools/pace.py`): fix its warnings by trimming lines and re-run. Never go over 60 s.
+ 8. **Build `app/src/episodes/<ep>/scenes.tsx`** (follow `series/design.md`): one component per scene id, reusing `books/<book>/world.tsx`. Add any new character or place to `world.tsx` in the house style and to its `CharacterSheet`. A brand-new recurring character needs the user's OK on the sheet (design.md §6) before the final render.
+ 9. Run `python tools/mix.py <ep>`, then `python tools/render.py <ep> --draft`. Do the full quality check from CLAUDE.md, fix, re-check.
+ 10. Final render: `python tools/render.py <ep>`.
+diff --git a/.claude/commands/upload-pack.md b/.claude/commands/upload-pack.md
+index 5542b3e..46f0cfa 100644
+--- a/.claude/commands/upload-pack.md
++++ b/.claude/commands/upload-pack.md
+@@ -8,8 +8,8 @@ Upload pack for: $ARGUMENTS
+ 2. Check: out\<id>.mp4 exists and is the FINAL render (not draft), ≤ 60 s, 1080×1920; cover.jpg exists. If anything is missing, say what to run.
+ 3. Print, in YouTube Studio's order, each value in its own copyable code block:
+    DETAILS
+-   - Title (≤ 100 chars; use publish.md's title)
+-   - Description (publish.md description + hashtags on the last line)
++   - Title (≤ 100 chars; use publish.md's title, no hashtags)
++   - Description (publish.md description + 3 hashtags on the last line)
+    - Thumbnail: "Select from video" → which moment (timestamp + what's on screen, from cover.jpg), and the path of cover.jpg in case custom upload is offered
+    - Playlist: "<Book> — Book Club with Noor & Baba" (tell me to create it if it doesn't exist yet)
+    - Audience: No, it's not made for kids
+@@ -17,7 +17,7 @@ Upload pack for: $ARGUMENTS
+    - Show more → Paid promotion: No · Altered content: No (clearly animated) · Tags (from publish.md) · Language: English · Category: Entertainment · Comments: On
+    VIDEO ELEMENTS: nothing (Shorts can't use end screens/cards)
+    CHECKS: just wait for "No issues found"
+-   VISIBILITY: Public now, or Schedule — suggest the next Mon/Thu slot from the release calendar that's not taken by another episode
++   VISIBILITY: Public now, or Schedule — suggest the next Mon/Thu slot from the release calendar that's not taken by another episode, between 8:30 PM and 12:00 AM PKT
+    AFTER PUBLISHING
+    - Pinned comment (from publish.md) — post it and pin it
+    - Then run: /published <id> <shorts url>
+diff --git a/CLAUDE.md b/CLAUDE.md
+index fa2caac..cba5736 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -6,6 +6,7 @@ This folder makes **"Book Club with Noor & Baba"**, a YouTube Shorts series wher
+ Read, in this order:
+ 1. `series/bible.md`: the show's fixed identity, rules, release calendar and book cycle
+    `series/design.md`: look and feel, the venue, book themes, new-character rules (read it before drawing anything)
++   `series/audience.md`: what the YouTube data says, and the length, hook and upload-time rules we took from it
+ 2. `series/continuity.md`: running jokes, open promises, vote scoreboard
+ 3. `series/EPISODES.md`: what's been made and published (regenerate first with `python tools/status.py`)
+ 4. the active book plan in `series/books/`
+@@ -32,7 +33,7 @@ YouTube packaging/analysis skills (from `.claude/skills/yt-*`, wired into the co
+ 
+ ## Folder map
+ ```
+-series/        bible.md · design.md · continuity.md · EPISODES.md (generated) · books/<book>.md (part plan, world style, cast)
++series/        bible.md · design.md · audience.md · continuity.md · EPISODES.md (generated) · books/<book>.md (part plan, world style, cast)
+ episodes/NNN-slug/
+    script.json   ← the episode (lines, speakers, scenes, effects). THE source of truth
+    episode.json  ← status: planned|scripted|voiced|rendered|published, dates, url, results
+@@ -45,7 +46,7 @@ app/           Remotion project (2D SVG in React)
+                                      (preview: `npx remotion still BookSheet ../review/sheet.png`)
+    src/episodes/NNN-slug/scenes.tsx ← this episode's story scenes: export SCENES { sceneId: Component }
+    src/current/     ← GENERATED by tools/use_episode.py (never edit)
+-tools/         setup.py voice.py mix.py use_episode.py render.py new_episode.py status.py remind.py book.py originality.py compile_book.py
++tools/         setup.py voice.py mix.py use_episode.py render.py new_episode.py status.py remind.py book.py originality.py pace.py compile_book.py
+ compilations/<book>/   monthly long video + chapters.txt + publish.md
+ library/<book>/  source.pdf + text/ + full.txt (PRIVATE, git-ignored) · index.json (pages, chapter headings) · bookmark.json (reading position + history)
+ assets/sfx/    optional real sounds: <name>.wav|mp3 replaces the synth (pop whoosh pageflip chime shimmer baa clink dundun coins thud gasp laugh), amb_<day|night|sea|town|desert|indoor>.mp3
+@@ -96,7 +97,7 @@ Use `python` (or `py` on Windows) for the tools.
+ 
+ ## Quality check (before showing ANY render)
+ Run `python tools/render.py <ep> --draft`, then open `episodes/<ep>/out/contact.jpg` and look at **every** tile:
+-- first line ≤ 0.3 s, story visible by ~5 s, total ≤ 60 s
++- first line starts ≤ 0.3 s, hook finished by 2.5 s, story visible by 4 s, total 30–45 s (never over 60 s): `python tools/pace.py <ep>`
+ - each scene matches its narration line; reveals land on their words
+ - no broken or overlapping limbs, nothing under the captions, no empty or black frames
+ - captions spelled right, in the right speaker colour
+@@ -105,7 +106,7 @@ Fix and re-check, then do the final render (no `--draft`). Tell the user what yo
+ 
+ ## After every episode (memory for next time)
+ 1. `episodes/<ep>/notes.md`: story covered, debate sides, jokes used, **promise for next episode**
+-2. `episodes/<ep>/publish.md`: title (≤ 60 chars, curiosity hook), 2-line description, 5–6 hashtags, pinned vote comment, and its **Upload checklist** (Audience / Age restriction / Altered content disclosure / Comments)
++2. `episodes/<ep>/publish.md`: title (≤ 60 chars, curiosity hook), 2-line description, 3 hashtags (none in the title), pinned vote comment, and its **Upload checklist** (Audience / Age restriction / Altered content disclosure / Comments)
+ 3. `series/continuity.md`: new jokes, promises (and mark old ones paid off), scoreboard row
+ 4. `series/books/<book>.md`: mark the part 🎬 (with its pages), set the next one 📝
+ 5. move the bookmark: `python tools/book.py advance …` (see above)
+diff --git a/series/audience.md b/series/audience.md
+new file mode 100644
+index 0000000..53d43a1
+--- /dev/null
++++ b/series/audience.md
+@@ -0,0 +1,24 @@
++# What the audience data says (and the rules we took from it)
++
++Read before writing, drawing or packaging an episode. The rules come from YouTube Studio's report on the first book's Shorts, checked against our own episodes. This repo is public: keep view counts, retention and other Studio numbers out of this file.
++
++What it showed: most viewers swipe away early, almost all are new to the show, parts are often seen out of order, and people watch well under half of a 52–60 s Short. **The sample is small**, so these are hints, not proof. Compare again after about 6 Shorts made with the rules below.
++
++## Rules from the next book on
++| Area | Rule |
++|---|---|
++| Hook | Baba's first line is about 7 words and finished by 2.5 s: a question, a shock or a feeling. (Episode 001's hook ran to 4.3 s and its story began at 7.1 s.) |
++| Story start | The book world is on screen by 4 s |
++| Length | 30–45 s including the vote card; 60 s is the hard limit |
++| Stands alone | The first narrator line says who the hero is and what they want or just lost, so a newcomer can follow. No "last time…" |
++| Scenes | 3–5 narrator scenes, each at most 5 s, with a visible change (reveal, camera move, light shift) about every 3 s |
++| Mood | Build each part around one emotional beat. Warm, moody light for feelings; brighter and sharper for action and twists |
++| Ending | The last spoken line asks viewers the episode's question directly. The vote card shows the same question |
++| Title | Story hook only, no hashtags in the title. 3 hashtags at the end of the description |
++| Upload time | Evening, 8:30 PM–12:00 AM PKT, on the usual Monday and Thursday |
++
++`python tools/pace.py <ep>` checks hook, story start, scene length and total. It only warns.
++
++## Still being tested
++- **Evening uploads:** the case for evenings rests on very few videos. Keep evenings for 6 uploads, then judge.
++- **Shorter episodes:** watch whether "stayed to watch" and the share of each Short watched both rise.
+diff --git a/series/bible.md b/series/bible.md
+index 148ed06..2789ae0 100644
+--- a/series/bible.md
++++ b/series/bible.md
+@@ -3,16 +3,16 @@
+ Read this before writing anything. It is the fixed identity of the show; change it only when the user asks.
+ 
+ ## Format
+-- YouTube Shorts: 1080×1920, 30 fps, **≤ 60 s** (target 45–55 s incl. the 2.4 s vote card).
++- YouTube Shorts: 1080×1920, 30 fps, **target 30–45 s** incl. the 2.4 s vote card, never over 60 s. The reasons are in `series/audience.md`.
+ - One **chunk** of a book per episode (never the whole book). Each book = a numbered series of parts (see `books/<book>.md`).
+ - Look & feel, venue, themes and new-character rules: see **`series/design.md`**.
+ 
+ ## Episode structure (always)
+-1. **Hook (0.25 s):** Baba's most dramatic question about this chunk, with a punch-in + reaction. No intro, no title card.
+-2. **Noor: "…Look!"** → book flies from her lap and opens. Story visible by **~5 s**.
+-3. **Book world:** narrator tells the chunk over **4–6 scenes** (one narrator line = one scene, ~5 s each), page-turn between scenes.
+-4. **Back in the library:** Baba objects (skeptic), Noor defends (dreamer), 2–4 short lines, at least one punch-in + reaction.
+-5. **Teaser** for the next part (Baba worries, Noor teases) → **vote card** with the episode question.
++1. **Hook (starts at 0.25 s, finished by 2.5 s):** Baba's most dramatic question about this chunk in about 7 words, with a punch-in + reaction. No intro, no title card.
++2. **Noor: "…Look!"** → book flies from her lap and opens. Keep this line to 2–4 words. Story visible by **4 s**.
++3. **Book world:** narrator tells the chunk over **3–5 scenes** (one narrator line = one scene, ≤ 5 s each), page-turn between scenes. The first line says who the hero is and what is at stake, so the part works for someone who has seen no other.
++4. **Back in the library:** Baba objects (skeptic), Noor defends (dreamer), 2 short lines, at least one punch-in + reaction.
++5. **Teaser** for the next part (one short line) → **the ask**: the last spoken line puts the episode's question to the viewer, e.g. Noor: "Would you go? Tell us!" → **vote card** with the same question.
+ 
+ ## Hosts
+ | | Noor | Baba |
+@@ -33,7 +33,7 @@ Read this before writing anything. It is the fixed identity of the show; change
+ - **The vote stays in the comments:** "Team Noor or Team Baba? 👇"
+ 
+ ## Writing rules
+-- Talk like a real father and daughter: short, warm, funny lines. Each line ≤ ~15 words. Narrator lines ≤ ~25 words.
++- Talk like a real father and daughter: short, warm, funny lines. Each line ≤ ~12 words (hook ~7). Narrator lines ≤ ~14 words (5 s).
+ - **Accuracy:** every story fact must match the book. Check against the book plan notes; if unsure, look it up before writing.
+ - **Copyright / originality:** retell in our own words. If we have the book's PDF it is a fact source only; `tools/originality.py` blocks any line sharing 8+ consecutive words with the book. At most one short quote (≤ 15 words) per episode, marked `"quote"` in script.json.
+ - **Continuity in the book:** each episode starts exactly where the bookmark says the last one ended (`python tools/book.py where <book>`). No skipped events that matter, no repeats.
+@@ -43,6 +43,7 @@ Read this before writing anything. It is the fixed identity of the show; change
+ - Family-friendly always: no violence detail, no romance beyond the book's mildest, nothing scary for kids.
+ 
+ ## Visual rules
++- Something visibly changes about every 3 s (reveal, camera move, light shift), and each part has one emotional beat with its own light: warm and moody for feelings, brighter and sharper for action.
+ - 2D, hand-drawn SVG in React (Remotion). Flat colours + one shade, ink outline `#2A1A12` 5–6 px, rounded friendly shapes.
+ - **No three.js, no AI images, no stock images.** Everything drawn in code.
+ - Captions sit at y ≈ 1530; keep y 1500–1650 free of key action. Top chip shows `Book · Part N: Title`.
+@@ -51,7 +52,7 @@ Read this before writing anything. It is the fixed identity of the show; change
+ ## Release calendar
+ | When | What | Command |
+ |---|---|---|
+-| **Every Monday + Thursday** | 1 new Short (the next part of the current book) | `/next-episode` → upload → `/published` |
++| **Every Monday + Thursday** | 1 new Short (the next part of the current book), uploaded **8:30 PM–12:00 AM PKT** | `/next-episode` → upload → `/published` |
+ | 2–3 days after each upload | log views + the vote | `/results` |
+ | **Last episode of the book** | the **Finale** Short: a recap and the final verdict, and viewers vote on the next book | `/finale` |
+ | **Last weekend of the month** | the **long video**: all parts of the book stitched into one 6–10 min video with chapters, uploaded as a normal YouTube video | `/compile-book <book>` |
+diff --git a/series/voice.md b/series/voice.md
+index 1bbba1f..104097d 100644
+--- a/series/voice.md
++++ b/series/voice.md
+@@ -9,16 +9,16 @@ the hook unless a scene clearly hands it to Noor.
+ 
+ A parent or kid who likes books, scrolling Shorts, who stops because two cozy, funny characters
+ are mid-argument about whether a 500-year-old stranger in a market can be trusted. They don't know
+-the book. They want 45 seconds that resolve into "wait, what happens next" and a vote.
++the book. They want 30–45 seconds that resolve into "wait, what happens next" and a vote.
+ 
+ ## How I actually talk
+ 
+ Two voices, never blended:
+ - **Baba** (the skeptic): dry, warm, short. Calls Noor "beta". Suspects everything is "a scam".
+-  Says "I have a bad feeling about this." ≤ ~15 words a line.
++  Says "I have a bad feeling about this." ≤ ~12 words a line, ~7 for the hook.
+ - **Noor** (the dreamer): curious, optimistic, loves the book. Says "Baba!", "Look!", "You always
+-  do, Baba!" ≤ ~15 words a line.
+-- **Narrator** (inside the book only): British storyteller cadence, ≤ ~25 words a line.
++  do, Baba!" ≤ ~12 words a line.
++- **Narrator** (inside the book only): British storyteller cadence, ≤ ~14 words a line.
+ 
+ ## Words I never use
+ 
+@@ -40,6 +40,6 @@ actually logged in `episode.json`.
+ 
+ ## My format
+ 
+-~45–55 seconds incl. a 2.4s vote card. Opens on Baba's hook (0.25s, punch-in), Noor says "Look!"
+-and the book opens by ~5s, 4–6 narrator scenes, back to the library for the debate, then a teaser
+-and vote card. No channel intro, no subscribe pitch — see `series/bible.md` for the full structure.
++30–45 seconds incl. a 2.4s vote card. Opens on Baba's hook (0.25s, punch-in, done by 2.5s), Noor says
++"Look!" and the book opens by 4s, 3–5 narrator scenes, back to the library for the debate, then a
++teaser, a spoken question to the viewer and the vote card. No channel intro, no subscribe pitch — see `series/bible.md` for the full structure.
+diff --git a/tools/pace.py b/tools/pace.py
+new file mode 100644
+index 0000000..e535397
+--- /dev/null
++++ b/tools/pace.py
+@@ -0,0 +1,41 @@
++"""Check an episode's pacing against the targets in series/audience.md.
++Usage: python tools/pace.py <episode: latest|001|folder-name>
++Reads episodes/<id>/data/lines.json (voice.py writes it, then runs this check itself).
++Targets only warn; the hard limit is still 60 s.
++"""
++import sys
++from common import find_episode, load_json
++
++CARD = 2.4       # vote card (Main.tsx)
++HOOK_END = 2.5   # Baba's hook line is finished
++STORY_START = 4.0  # the narrator (book world) begins
++SCENE_MAX = 5.0  # longest single story scene
++TOTAL_MIN, TOTAL_MAX, HARD_MAX = 30, 45, 60  # including the vote card
++
++def pace(data):
++    """Return (summary, warnings) for a lines.json dict."""
++    lines = data["lines"]; total = data["duration"] + CARD
++    summary = [f"total {total:.1f}s"]; warn = []
++    if total > HARD_MAX: warn.append(f"total {total:.1f}s is over the {HARD_MAX}s limit for the show: trim the script")
++    elif total > TOTAL_MAX: warn.append(f"total {total:.1f}s, target {TOTAL_MIN}-{TOTAL_MAX}s: cut a scene or shorten lines")
++    elif total < TOTAL_MIN: warn.append(f"total {total:.1f}s, target {TOTAL_MIN}-{TOTAL_MAX}s: there is room for more story")
++    hook = lines[0]["end"]; summary.append(f"hook ends {hook:.1f}s")
++    if hook > HOOK_END: warn.append(f"hook ends at {hook:.1f}s, target {HOOK_END}s: about 7 words")
++    nar = [i for i, l in enumerate(lines) if l["who"] == "narrator"]
++    if nar:
++        story = lines[nar[0]]["start"]; summary.append(f"story starts {story:.1f}s")
++        if story > STORY_START: warn.append(f"story starts at {story:.1f}s, target {STORY_START}s: shorten the opening")
++        for i in nar:
++            d = lines[i]["end"] - lines[i]["start"]
++            if d > SCENE_MAX: warn.append(f"scene '{lines[i].get('scene')}' lasts {d:.1f}s, target {SCENE_MAX}s: shorten the line")
++    return ", ".join(summary), warn
++
++def report(data):
++    summary, warn = pace(data)
++    print(f"Pacing: {summary}")
++    for w in warn: print(f"  WARNING: {w}")
++    if not warn: print("  all pacing targets met")
++
++if __name__ == "__main__":
++    if len(sys.argv) < 2: sys.exit(__doc__)
++    report(load_json(find_episode(sys.argv[1]) / "data" / "lines.json"))
+diff --git a/tools/voice.py b/tools/voice.py
+index d9bf23a..63c8efe 100644
+--- a/tools/voice.py
++++ b/tools/voice.py
+@@ -8,6 +8,7 @@ from pathlib import Path
+ import numpy as np
+ from scipy.io import wavfile
+ from common import config, find_episode, load_json, save_json
++from pace import report
+ 
+ SR, FPS = 24000, 30
+ LEAD, GAP, OUTRO = 0.25, 0.32, 0.3
+@@ -83,8 +84,7 @@ def main():
+     if not any(w["line"] == bo["line"] and norm(w["w"]) == norm(bo["word"]) for w in words):
+         bad.append(f"book_open: '{bo['word']}' not in line {bo['line']}")
+     print(f"\nDuration {dur:.1f}s (+2.4s end card = {dur + 2.4:.1f}s)")
+-    if dur + 2.4 > 60:
+-        print("WARNING: over 60s — trim the script for Shorts.")
++    report({"duration": dur, "lines": lines})
+     if bad:
+         sys.exit("Cue words not found: " + "; ".join(bad))
+ 
+-- 
+2.43.0
+
