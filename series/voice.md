@@ -9,16 +9,16 @@ the hook unless a scene clearly hands it to Noor.
 
 A parent or kid who likes books, scrolling Shorts, who stops because two cozy, funny characters
 are mid-argument about whether a 500-year-old stranger in a market can be trusted. They don't know
-the book. They want 45 seconds that resolve into "wait, what happens next" and a vote.
+the book. They want 30–45 seconds that resolve into "wait, what happens next" and a vote.
 
 ## How I actually talk
 
 Two voices, never blended:
 - **Baba** (the skeptic): dry, warm, short. Calls Noor "beta". Suspects everything is "a scam".
-  Says "I have a bad feeling about this." ≤ ~15 words a line.
+  Says "I have a bad feeling about this." ≤ ~12 words a line, ~7 for the hook.
 - **Noor** (the dreamer): curious, optimistic, loves the book. Says "Baba!", "Look!", "You always
-  do, Baba!" ≤ ~15 words a line.
-- **Narrator** (inside the book only): British storyteller cadence, ≤ ~25 words a line.
+  do, Baba!" ≤ ~12 words a line.
+- **Narrator** (inside the book only): British storyteller cadence, ≤ ~14 words a line.
 
 ## Words I never use
 
@@ -40,6 +40,6 @@ actually logged in `episode.json`.
 
 ## My format
 
-~45–55 seconds incl. a 2.4s vote card. Opens on Baba's hook (0.25s, punch-in), Noor says "Look!"
-and the book opens by ~5s, 4–6 narrator scenes, back to the library for the debate, then a teaser
-and vote card. No channel intro, no subscribe pitch — see `series/bible.md` for the full structure.
+30–45 seconds incl. a 2.4s vote card. Opens on Baba's hook (0.25s, punch-in, done by 2.5s), Noor says
+"Look!" and the book opens by 4s, 3–5 narrator scenes, back to the library for the debate, then a
+teaser, a spoken question to the viewer and the vote card. No channel intro, no subscribe pitch — see `series/bible.md` for the full structure.

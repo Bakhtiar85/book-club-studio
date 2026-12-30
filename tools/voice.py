@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 from scipy.io import wavfile
 from common import config, find_episode, load_json, save_json
+from pace import report
 
 SR, FPS = 24000, 30
 LEAD, GAP, OUTRO = 0.25, 0.32, 0.3
@@ -83,8 +84,7 @@ def main():
     if not any(w["line"] == bo["line"] and norm(w["w"]) == norm(bo["word"]) for w in words):
         bad.append(f"book_open: '{bo['word']}' not in line {bo['line']}")
     print(f"\nDuration {dur:.1f}s (+2.4s end card = {dur + 2.4:.1f}s)")
-    if dur + 2.4 > 60:
-        print("WARNING: over 60s — trim the script for Shorts.")
+    report({"duration": dur, "lines": lines})
     if bad:
         sys.exit("Cue words not found: " + "; ".join(bad))
 

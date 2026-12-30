@@ -8,8 +8,8 @@ Upload pack for: $ARGUMENTS
 2. Check: out\<id>.mp4 exists and is the FINAL render (not draft), ≤ 60 s, 1080×1920; cover.jpg exists. If anything is missing, say what to run.
 3. Print, in YouTube Studio's order, each value in its own copyable code block:
    DETAILS
-   - Title (≤ 100 chars; use publish.md's title)
-   - Description (publish.md description + hashtags on the last line)
+   - Title (≤ 100 chars; use publish.md's title, no hashtags)
+   - Description (publish.md description + 3 hashtags on the last line)
    - Thumbnail: "Select from video" → which moment (timestamp + what's on screen, from cover.jpg), and the path of cover.jpg in case custom upload is offered
    - Playlist: "<Book> — Book Club with Noor & Baba" (tell me to create it if it doesn't exist yet)
    - Audience: No, it's not made for kids
@@ -17,7 +17,7 @@ Upload pack for: $ARGUMENTS
    - Show more → Paid promotion: No · Altered content: No (clearly animated) · Tags (from publish.md) · Language: English · Category: Entertainment · Comments: On
    VIDEO ELEMENTS: nothing (Shorts can't use end screens/cards)
    CHECKS: just wait for "No issues found"
-   VISIBILITY: Public now, or Schedule — suggest the next Mon/Thu slot from the release calendar that's not taken by another episode
+   VISIBILITY: Public now, or Schedule — suggest the next Mon/Thu slot from the release calendar that's not taken by another episode, between 8:30 PM and 12:00 AM PKT
    AFTER PUBLISHING
    - Pinned comment (from publish.md) — post it and pin it
    - Then run: /published <id> <shorts url>
