@@ -9,4 +9,5 @@
 | 005 | The Alchemist | Part 5: The Oasis | published | 2026-12-08 |  |  | https://youtube.com/shorts/JsUPfl1qJuE |
 | 006 | The Alchemist | Part 6: Farewell to Fatima | published | 2026-12-12 |  |  | https://youtube.com/shorts/F9yijZlPr1g?feature=share |
 | 007 | The Alchemist | Part 7: Trial by the Tribe | published | 2026-12-15 |  |  | https://youtube.com/shorts/YBjnpowHHgM?feature=share |
-| 008 | The Alchemist | Part 8: The Treasure | rendered |  |  |  |  |
+| 008 | The Alchemist | Part 8: The Treasure | published | 2026-12-21 |  |  | https://youtube.com/shorts/2kn_Wz0VpE0 |
+| 009 | The Alchemist | Finale | rendered |  |  |  |  |

@@ -1,26 +1,26 @@
 {
  "book": "The Alchemist",
  "author": "Paulo Coelho",
- "part": "Part 8: The Treasure",
- "question": "Was the journey the real treasure?",
+ "part": "Finale",
+ "question": "Next book?",
  "vote": {
-  "noor": "everything he learned",
-  "baba": "the gold, obviously"
+  "noor": "Alice's Adventures in Wonderland",
+  "baba": "The Wonderful Wizard of Oz"
  },
- "next": "Next: The Finale",
+ "next": "Vote in the comments!",
  "book_open": {
   "line": 1,
   "word": "Look"
  },
- "id": "008-alchemist-p8-the-treasure",
- "duration": 56.86,
+ "id": "009-alchemist-finale",
+ "duration": 55.012,
  "lines": [
   {
    "i": 0,
    "who": "baba",
-   "text": "Would you risk dying twice over, after a year's journey across the Sahara?",
+   "text": "Would you risk dying twice over, after a year's journey across the Sahara, for one dream?",
    "start": 0.25,
-   "end": 4.666,
+   "end": 5.46,
    "fx": [
     {
      "on": "risk",
@@ -33,88 +33,88 @@
   {
    "i": 1,
    "who": "noor",
-   "text": "He already did, Baba. Look!",
-   "start": 4.916,
-   "end": 6.534
+   "text": "He did all of it, Baba. Look!",
+   "start": 5.71,
+   "end": 7.355
   },
   {
    "i": 2,
    "who": "narrator",
-   "scene": "monastery_gold",
-   "text": "At a desert monastery, the alchemist melts lead over the fire, and it turns to solid gold, exactly as he promised.",
-   "start": 7.134,
-   "end": 14.225,
-   "ambience": "indoor",
-   "sfx": [
-    {
-     "on": "gold",
-     "sound": "shimmer"
-    }
-   ]
+   "scene": "recap_start",
+   "text": "It began with a shepherd, his sheep, and an old king who spoke of Personal Legends.",
+   "start": 7.955,
+   "end": 13.111,
+   "ambience": "night"
   },
   {
    "i": 3,
    "who": "narrator",
-   "scene": "farewell",
-   "text": "They divide the gold: the alchemist returns to the desert, Santiago rides toward the pyramids.",
-   "start": 14.545,
-   "end": 20.577,
-   "ambience": "desert"
+   "scene": "recap_journey",
+   "text": "He lost everything in Tangier, rebuilt it all in a crystal shop, then crossed an entire desert by caravan.",
+   "start": 13.431,
+   "end": 19.816,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "rebuilt",
+     "sound": "coins"
+    }
+   ]
   },
   {
    "i": 4,
    "who": "narrator",
-   "scene": "pyramids_dig",
-   "text": "Under a full moon he finally sees the pyramids, and digs where his heart told him to.",
-   "start": 20.897,
-   "end": 26.2,
-   "ambience": "night",
+   "scene": "recap_oasis",
+   "text": "At an oasis he fell in love, read danger in the hawks, and finally met the masked alchemist himself.",
+   "start": 20.136,
+   "end": 26.61,
+   "ambience": "desert",
    "sfx": [
     {
-     "on": "digs",
-     "sound": "thud"
+     "on": "danger",
+     "sound": "dundun"
     }
    ]
   },
   {
    "i": 5,
    "who": "narrator",
-   "scene": "attacked",
-   "text": "Refugees beat him for gold he doesn't have, but their leader laughs about his buried treasure: a ruined church in Spain, under a sycamore tree.",
-   "start": 26.52,
-   "end": 34.89,
-   "ambience": "night",
+   "scene": "recap_wind_gold",
+   "text": "Captured by tribesmen, he turned himself into the wind. Then he watched the alchemist turn lead into gold.",
+   "start": 26.93,
+   "end": 33.1,
+   "ambience": "desert",
    "sfx": [
     {
-     "on": "beat",
-     "sound": "dundun"
+     "on": "wind",
+     "sound": "whoosh"
     }
    ]
   },
   {
    "i": 6,
    "who": "narrator",
-   "scene": "treasure",
-   "text": "Santiago travels home, digs beneath that very sycamore, and finds a chest of gold and jewels waiting, just as the old king promised.",
-   "start": 35.21,
-   "end": 43.605,
-   "ambience": "desert",
+   "scene": "recap_treasure",
+   "text": "And at the very end, beneath a sycamore in the same ruined church, he found treasure exactly where his heart said it would be.",
+   "start": 33.42,
+   "end": 40.232,
+   "ambience": "night",
    "sfx": [
     {
-     "on": "finds",
-     "sound": "coins"
+     "on": "found",
+     "sound": "shimmer"
     }
    ]
   },
   {
    "i": 7,
    "who": "baba",
-   "text": "A treasure exactly where an old dream said it'd be? Fine, I'm convinced.",
-   "start": 44.005,
-   "end": 48.599,
+   "text": "Eight parts, one whole desert. Fine, beta, it was worth it.",
+   "start": 40.632,
+   "end": 44.149,
    "fx": [
     {
-     "on": "convinced",
+     "on": "worth",
      "punch": true,
      "react": "sweat",
      "react_dur": 1.6,
@@ -125,12 +125,12 @@
   {
    "i": 8,
    "who": "noor",
-   "text": "The treasure wasn't the gold, Baba. It was who he became along the way!",
-   "start": 48.919,
-   "end": 52.378,
+   "text": "I told you, Baba. It was never about the gold!",
+   "start": 44.469,
+   "end": 46.877,
    "fx": [
     {
-     "on": "became",
+     "on": "gold",
      "punch": true,
      "react": "stars",
      "happy": 1.3,
@@ -141,12 +141,12 @@
   {
    "i": 9,
    "who": "baba",
-   "text": "I'd rather keep my gold in a bank, beta.",
-   "start": 52.698,
-   "end": 54.89,
+   "text": "This season was close, beta -- settle it below: Noor or Baba?",
+   "start": 47.197,
+   "end": 50.676,
    "fx": [
     {
-     "on": "bank",
+     "on": "close",
      "punch": true,
      "react": "sweat",
      "sound": "dundun"
@@ -156,9 +156,9 @@
   {
    "i": 10,
    "who": "noor",
-   "text": "I want a dream too!",
-   "start": 55.21,
-   "end": 56.24,
+   "text": "And I already want a dream of my own. Vote for our next book below!",
+   "start": 50.996,
+   "end": 54.392,
    "fx": [
     {
      "on": "dream",

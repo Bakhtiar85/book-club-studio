@@ -12,7 +12,9 @@ Status: ✅ done · 🎬 rendered · 📝 next up · ⏳ later. **Verify every d
 | 6 | Farewell to Fatima | 89–95 | The alchemist welcomes Santiago into his tent; grabs a venomous cobra bare-handed (life in the desert); offers to guide him across the desert; Santiago chooses to go, and says goodbye to Fatima before dawn | Does leaving prove love, or does staying? | 🎬 |
 | 7 | Trial by the Tribe | 96–116 | The desert journey; learning to listen to his heart; captured by tribesmen as suspected spies; given three days to prove he can turn himself into the wind, or die | Can you really "become the wind"? | 🎬 |
 | 8 | The Treasure | 117–125 | The alchemist turns lead into gold at a monastery, then they part ways; Santiago reaches the pyramids alone, digs, is beaten by refugees; their leader mocks his own dream of a treasure under a sycamore in a ruined church in Spain; Santiago goes home and finds it | Was the journey the real treasure? | 🎬 |
-| 9 | Finale | — | Recap of the whole journey; Noor and Baba's final verdict; season scoreboard; viewers vote on the next book (2–3 options) | Was it worth it? | 📝 |
+| 9 | Finale | — | Recap of the whole journey; Noor and Baba's final verdict; season scoreboard; viewers vote on the next book (2–3 options) | Was it worth it? | 🎬 |
+
+**Book status: ✅ COMPLETE** — all 9 parts made and published. No real vote scoreboard was ever logged this season (`/results` was never run); the Finale called the season "close" rather than inventing a tally. Next-book vote offered: Alice's Adventures in Wonderland / The Wonderful Wizard of Oz on screen, The Jungle Book in the pinned comment.
 
 Originally planned as 8 parts + Finale; pages 89-117 turned out to hold three distinct arcs (alchemist's introduction/Fatima farewell, the heart-philosophy/capture/wind-transformation climax, and the monastery gold demonstration), too much even for this show's usual compression — split into Parts 6-7 (with the gold demonstration folded into Part 8's opening instead), expanding to 9 parts + Finale. The bible explicitly allows this ("if a book needs more parts, it can run into the next month").
 

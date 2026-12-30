@@ -15,7 +15,8 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 - ~~After 005: Baba's "magic" suspicion is still unpaid — the real test is Part 6, when the alchemist's abilities (turning into the wind) are actually shown.~~ **Still pending** — Part 6 turned out to be the Fatima-farewell half of what was originally planned as one episode (see the book-plan split below); the wind transformation moved to the new Part 7. Baba's teaser in 006 restates it directly: "soldiers capture them, and want him to turn into the wind?!"
 - ~~After 006: Baba's "magic"/"wind" skepticism is primed for Part 7 — that's now definitely where it gets tested, one way or the other.~~ **Paid off in 007** — Santiago actually becomes the wind on screen, astonishing the camp.
 - ~~After 007: Baba pivots straight from "wind" to demanding "proof" on turning lead into gold — pay this off in Part 8 with the monastery gold demonstration.~~ **Paid off in 008** — the gold demonstration opens the episode.
-- After 008: Noor says "I want a dream of my own" — pay this off in the Finale with the viewer vote on the next book.
+- ~~After 008: Noor says "I want a dream of my own" — pay this off in the Finale with the viewer vote on the next book.~~ **Paid off in 009 (Finale)** — becomes her literal teaser into the next-book vote.
+- After 009 (Finale): viewers vote on the next book — Alice's Adventures in Wonderland, The Wonderful Wizard of Oz (on screen), or The Jungle Book (pinned comment). Whichever wins starts via `/new-book`.
 
 ## Scoreboard (from comments; update with /results)
 | Episode | Question | Team Noor | Team Baba | Winner |
@@ -28,6 +29,9 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 | 006 | Does leaving prove love, or does staying? | – | – | – |
 | 007 | Can you really become the wind? | – | – | – |
 | 008 | Was the journey the real treasure? | – | – | – |
+| 009 (Finale) | Next book? | Alice's Adventures in Wonderland | The Wonderful Wizard of Oz | – |
+
+**Note:** no `/results` command was ever run this season, so there are no real counts above for any episode (001-008 also never had a vote logged) — the Finale was written to acknowledge this honestly (Baba calls the season "close... almost split down the middle") rather than invent a tally. If real comment counts ever surface, backfill this table before compiling the book.
 
 ## Production notes (retention / packaging learnings)
 - **Ep.003 retention (checked 2026-12-03, ~1.5 days after publish):** 192 views, 187 of them from the Shorts feed (distribution is healthy — the algorithm gave it a fair shot). But only 15.6% "stayed to watch" / 84.4% swiped away, and average watch time was ~3.75s on a 55s video (~7%). That combination means the leak is in the cold open, not the title/thumbnail.
@@ -40,6 +44,7 @@ Update this after EVERY episode (new running jokes, promises made, vote results)
 - **Ep.006 note:** hook cued to "risk" (word 3 of 14, ~0.8s in), same timing discipline as before, scored 55 WORKABLE — but per the above, not expecting this alone to move retention. No new theory yet; still collecting data.
 - **Ep.007 note:** hook cued to "risk" (word 3 of 14, ~0.8s in), same timing discipline, scored 56 WORKABLE. Still no new theory on the real driver of the swings — keep checking retention on this one and the next before forming one.
 - **Ep.008 note:** hook cued to "risk" (word 3 of 13), same timing discipline, scored 56 WORKABLE after several WEAK attempts (STAKES/SPECIFICITY kept flagging on shorter phrasings; a digit-based variant scored 60 WORKABLE but rejected since the bible requires spoken numbers as words). No new retention theory yet — still collecting data.
+- **Ep.008 retention (checked 2026-12-22, ~1 day after publish):** only 2 views so far, 100% from the Shorts feed, 50.0% stayed / 50.0% swiped. n=2 is not a usable sample — one viewer's behavior swings the percentage by 50 points. Not calling this good or bad; just too early. Re-check once it clears 20+ views before reading anything into it.
 - **Ep.007 retention (checked 2026-12-21, ~6 days after publish):** 22 views, 95% from Shorts feed, 54.6% stayed to watch / 45.4% swiped away — the best stay-rate since Ep.004's 65.2% (n=23), well above Ep.003 (14.9–15.6%), Ep.005 (9.5%) and presumably Ep.006 (not logged). Sample is still small (n=22), so not calling this proof of anything either — but it's the second data point in the "early-cue timing episodes can run 50%+" camp vs. the two that tanked despite identical timing. Worth a closer look once Ep.004, 006 and 007 all have 100+ view samples: is there a pattern in which specific episodes/hooks did well vs. badly beyond just the cue timing (hook phrasing? story content? day posted — Ep.004/007 both posted mid-week)? Keep collecting, don't theorize yet.
 
 ## Facts established on screen (keep consistent)

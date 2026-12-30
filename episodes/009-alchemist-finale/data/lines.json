@@ -1,0 +1,173 @@
+{
+ "book": "The Alchemist",
+ "author": "Paulo Coelho",
+ "part": "Finale",
+ "question": "Next book?",
+ "vote": {
+  "noor": "Alice's Adventures in Wonderland",
+  "baba": "The Wonderful Wizard of Oz"
+ },
+ "next": "Vote in the comments!",
+ "book_open": {
+  "line": 1,
+  "word": "Look"
+ },
+ "id": "009-alchemist-finale",
+ "duration": 55.012,
+ "lines": [
+  {
+   "i": 0,
+   "who": "baba",
+   "text": "Would you risk dying twice over, after a year's journey across the Sahara, for one dream?",
+   "start": 0.25,
+   "end": 5.46,
+   "fx": [
+    {
+     "on": "risk",
+     "punch": true,
+     "shake": true,
+     "react": "?!"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "who": "noor",
+   "text": "He did all of it, Baba. Look!",
+   "start": 5.71,
+   "end": 7.355
+  },
+  {
+   "i": 2,
+   "who": "narrator",
+   "scene": "recap_start",
+   "text": "It began with a shepherd, his sheep, and an old king who spoke of Personal Legends.",
+   "start": 7.955,
+   "end": 13.111,
+   "ambience": "night"
+  },
+  {
+   "i": 3,
+   "who": "narrator",
+   "scene": "recap_journey",
+   "text": "He lost everything in Tangier, rebuilt it all in a crystal shop, then crossed an entire desert by caravan.",
+   "start": 13.431,
+   "end": 19.816,
+   "ambience": "town",
+   "sfx": [
+    {
+     "on": "rebuilt",
+     "sound": "coins"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "who": "narrator",
+   "scene": "recap_oasis",
+   "text": "At an oasis he fell in love, read danger in the hawks, and finally met the masked alchemist himself.",
+   "start": 20.136,
+   "end": 26.61,
+   "ambience": "desert",
+   "sfx": [
+    {
+     "on": "danger",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "who": "narrator",
+   "scene": "recap_wind_gold",
+   "text": "Captured by tribesmen, he turned himself into the wind. Then he watched the alchemist turn lead into gold.",
+   "start": 26.93,
+   "end": 33.1,
+   "ambience": "desert",
+   "sfx": [
+    {
+     "on": "wind",
+     "sound": "whoosh"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "who": "narrator",
+   "scene": "recap_treasure",
+   "text": "And at the very end, beneath a sycamore in the same ruined church, he found treasure exactly where his heart said it would be.",
+   "start": 33.42,
+   "end": 40.232,
+   "ambience": "night",
+   "sfx": [
+    {
+     "on": "found",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "who": "baba",
+   "text": "Eight parts, one whole desert. Fine, beta, it was worth it.",
+   "start": 40.632,
+   "end": 44.149,
+   "fx": [
+    {
+     "on": "worth",
+     "punch": true,
+     "react": "sweat",
+     "react_dur": 1.6,
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "who": "noor",
+   "text": "I told you, Baba. It was never about the gold!",
+   "start": 44.469,
+   "end": 46.877,
+   "fx": [
+    {
+     "on": "gold",
+     "punch": true,
+     "react": "stars",
+     "happy": 1.3,
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "who": "baba",
+   "text": "This season was close, beta -- settle it below: Noor or Baba?",
+   "start": 47.197,
+   "end": 50.676,
+   "fx": [
+    {
+     "on": "close",
+     "punch": true,
+     "react": "sweat",
+     "sound": "dundun"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "who": "noor",
+   "text": "And I already want a dream of my own. Vote for our next book below!",
+   "start": 50.996,
+   "end": 54.392,
+   "fx": [
+    {
+     "on": "dream",
+     "react": "heart",
+     "react_dur": 2.2,
+     "happy": 2.0,
+     "sound": "shimmer"
+    }
+   ]
+  }
+ ]
+}
